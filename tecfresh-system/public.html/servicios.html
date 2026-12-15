@@ -1,0 +1,664 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Servicios | Tecfresh</title>
+
+    <meta name="description" content="Conoce los servicios técnicos y soluciones de medición para agricultura, agroindustria, alimentos y laboratorios de Tecfresh.">
+
+    <link rel="icon" href="img/logo.tecfresh.webp">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="servicios.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="pagina-servicios">
+
+
+<!-- TOPBAR TECFRESH -->
+    <div class="topbar">
+        <div class="topbar-right">
+
+            <div class="top-dropdown">
+                <span data-lang="deliverToPeru" class="top-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Entregar en Perú
+                </span>
+            </div>
+
+            <div class="top-dropdown">
+                <span class="top-item" id="currentLanguage">ES</span>
+                <div class="top-dropdown-content">
+                    <a href="#" onclick="changeLanguage('es');return false;">Español</a>
+                    <a href="#" onclick="changeLanguage('en');return false;">English</a>
+                </div>
+            </div>
+
+            <div class="top-dropdown">
+                <span class="top-item" id="currentCurrency">PEN</span>
+                <div class="top-dropdown-content">
+                    <a href="#" onclick="changeCurrency('PEN');return false;">Soles (PEN)</a>
+                    <a href="#" onclick="changeCurrency('USD');return false;">Dólares (USD)</a>
+                </div>
+            </div>
+
+            <a href="#" class="top-item"><i class="fa-solid fa-cart-shopping"></i> Carrito</a>
+            <a href="#" class="top-item">Iniciar sesión</a>
+            <a href="#" class="create-account">Crear cuenta</a>
+
+        </div>
+    </div>
+
+
+    <!-- CABECERA ORIGINAL DE TECFRESH -->
+<!-- ======================================================
+     HEADER
+====================================================== -->
+
+  <header class="header">
+
+    <div class="header-left">
+      <img class="logo-img" src="img/logo.tecfresh.webp">
+    </div>
+
+    <div class="header-search">
+    <div class="search-box">
+        <i class="fas fa-search"></i><input
+            type="text"
+            id="searchInput"
+            placeholder="Buscar equipos, marcas, parámetros o aplicaciones..."
+        >
+
+        <button>Buscar</button>
+    </div>
+
+    <div id="searchDropdown" class="search-dropdown">
+
+        <div
+            id="searchPreview"
+            class="search-preview">
+        </div>
+
+        <div
+            id="searchResults"
+            class="search-results">
+        </div>
+
+    </div>
+
+</div>
+    <div class="header-right">
+
+      <nav class="menu">
+        <a href="index.html" data-lang="home">Inicio</a>
+        <a href="tienda.html" data-lang="shop">Tienda</a>
+        <a href="servicios.html" data-lang="services">Servicios</a>
+        <a href="contacto.html" data-lang="contact">Contacto</a>
+        <a href="nosotros.html" data-lang="about">Nosotros</a>
+        <a href="blog.html" data-lang="blog">Blog</a>
+        <a href="Tecfreshnews.html" data-lang="Tecfreshnews">TecfreshNews</a>
+        <a href="documentos.html" data-lang="documents">Documentos</a>
+      </nav>
+
+    </div>
+
+  </header>
+
+
+        <!-- HERO -->
+        <section class="servicios-hero">
+            <div class="servicios-hero-fondo"></div>
+
+            <div class="servicios-container servicios-hero-grid">
+
+                <div class="servicios-hero-contenido">
+                    <div class="servicios-eyebrow">
+                        <span class="punto-verde"></span>
+                        SOLUCIONES PARA LA AGROINDUSTRIA
+                    </div>
+
+                    <h1>
+                        Servicios que impulsan
+                        <span>la precisión</span>
+                        de tu negocio.
+                    </h1>
+
+                    <p>
+                        Te acompañamos en la selección, el uso y el
+                        mantenimiento de instrumentos de medición para
+                        agricultura, industria alimentaria y laboratorios.
+                    </p>
+
+                    <div class="servicios-hero-botones">
+                        <a href="#nuestros-servicios" class="btn-servicios btn-verde">
+                            Conocer servicios
+                            <span>↓</span>
+                        </a>
+
+                        <a href="contacto.html" class="btn-servicios btn-outline">
+                            Contactar con Tecfresh
+                            <span>↗</span>
+                        </a>
+                    </div>
+
+                    <div class="servicios-hero-nota">
+                        <span class="nota-icono">✓</span>
+                        Soluciones orientadas a las necesidades de tu operación
+                    </div>
+                </div>
+
+                <div class="servicios-hero-visual">
+                    <div class="servicios-hero-imagen">
+                        <img
+                            src="img/serviciotecnico.jpg"
+                            alt="Especialista utilizando instrumentos de medición en un cultivo"
+                            onerror="this.style.display='none'; this.parentElement.classList.add('sin-imagen');">
+                        <div class="servicios-imagen-etiqueta">
+                            <span class="etiqueta-punto"></span>
+                            Tecnología aplicada al campo
+                        </div>
+                    </div>
+
+                    <div class="servicios-hero-sello">
+                        <span class="sello-icono">✳</span>
+                        <div>
+                            <strong>Medición precisa</strong>
+                            <small>Decisiones con información</small>
+                        </div>
+                    </div>
+
+                    <div class="servicios-decoracion decoracion-1"></div>
+                    <div class="servicios-decoracion decoracion-2"></div>
+                </div>
+
+            </div>
+
+            <div class="servicios-hero-linea"></div>
+        </section>
+
+        <!-- FRANJA DE ESPECIALIDADES -->
+        <section class="servicios-especialidades">
+            <div class="servicios-container especialidades-grid">
+                <div>
+                    <span class="especialidad-numero">01</span>
+                    <span>Agricultura de precisión</span>
+                </div>
+                <div>
+                    <span class="especialidad-numero">02</span>
+                    <span>Industria alimentaria</span>
+                </div>
+                <div>
+                    <span class="especialidad-numero">03</span>
+                    <span>Laboratorios y control</span>
+                </div>
+                <div>
+                    <span class="especialidad-numero">04</span>
+                    <span>Medición y monitoreo</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICIOS -->
+        <section class="servicios-seccion" id="nuestros-servicios">
+            <div class="servicios-container">
+
+                <div class="servicios-titulo-seccion">
+                    <div>
+                        <span class="servicios-kicker">QUÉ PODEMOS HACER POR TI</span>
+                        <h2>Soluciones para cada etapa<br>de tu operación.</h2>
+                    </div>
+                </div>
+
+                <div class="servicios-cards">
+
+                    <article class="servicio-card servicio-card-destacado">
+                        <div class="servicio-card-top">
+                            <span class="servicio-icono">
+                                <svg viewBox="0 0 48 48" aria-hidden="true">
+                                    <rect x="14" y="7" width="20" height="34" rx="4"></rect>
+                                    <path d="M19 14h10M19 20h10M19 27h4M24 32v3"></path>
+                                </svg>
+                            </span>
+                            <span class="servicio-card-numero">01</span>
+                        </div>
+
+                        <h3>Calibración de instrumentos</h3>
+                        <p>
+                            Consulta por servicios de calibración para
+                            instrumentos de medición y conoce las opciones
+                            disponibles para tu equipo.
+                        </p>
+
+                        <a href="contacto.html" class="servicio-enlace">
+                            Consultar calibración <span>↗</span>
+                        </a>
+                    </article>
+
+
+
+
+<article class="servicio-card">
+                        <div class="servicio-card-top">
+                            <span class="servicio-icono">
+                                <svg viewBox="0 0 48 48" aria-hidden="true">
+                                    <path d="M24 7l16 9v16l-16 9-16-9V16z"></path>
+                                    <path d="M8 16l16 9 16-9M24 25v16M16 12l16 9"></path>
+                                </svg>
+                            </span>
+                            <span class="servicio-card-numero">02</span>
+                        </div>
+
+                        <h3>Soporte y mantenimiento</h3>
+                        <p>
+                            Consulta la disponibilidad de evaluación,
+                            mantenimiento y soporte para tus instrumentos
+                            de medición.
+                        </p>
+
+                        <a href="contacto.html" class="servicio-enlace">
+                            Solicitar información <span>↗</span>
+                        </a>
+                    </article>
+
+
+<article class="servicio-card">
+                        <div class="servicio-card-top">
+                            <span class="servicio-icono">
+                                <svg viewBox="0 0 48 48" aria-hidden="true">
+                                    <rect x="7" y="10" width="34" height="25" rx="3"></rect>
+                                    <path d="M17 41h14M24 35v6M13 27l7-7 6 5 9-10"></path>
+                                </svg>
+                            </span>
+                            <span class="servicio-card-numero">03</span>
+                        </div>
+
+                        <h3>Reparación de Equipos</h3>
+                        <p>
+                            Soluciones confiables para que tu equipo siga en funcionamiento
+                        </p>
+
+                        <a href="contacto.html" class="servicio-enlace">
+                            Consultar disponibilidad <span>↗</span>
+                        </a>
+                    </article>
+
+
+<article class="servicio-card">
+                        <div class="servicio-card-top">
+                            <span class="servicio-icono">
+                                <svg viewBox="0 0 48 48" aria-hidden="true">
+                                    <path d="M11 8h19l8 8v24H11z"></path>
+                                    <path d="M30 8v9h8M17 24h14M17 30h14M17 36h9"></path>
+                                </svg>
+                            </span>
+                            <span class="servicio-card-numero">04</span>
+                        </div>
+
+                        <h3>Capacitación</h3>
+                        <p>
+                            Conocimientos prácticos para un mejor uso y cuidado de tus equipos.
+                        </p>
+
+                        <a href="tienda.html" class="servicio-enlace">
+                            Consulta capacitación <span>↗</span>
+                        </a>
+                    </article>
+
+
+
+<article class="servicio-card">
+                        <div class="servicio-card-top">
+                            <span class="servicio-icono">
+                                <svg viewBox="0 0 48 48" aria-hidden="true">
+                                    <circle cx="24" cy="16" r="7"></circle>
+                                    <path d="M10 40c1-9 6-14 14-14s13 5 14 14M6 13h6M36 13h6M24 3v4"></path>
+                                </svg>
+                            </span>
+                            <span class="servicio-card-numero">05</span>
+                        </div>
+
+                        <h3>Asesoría</h3>
+                        <p>
+                            Te acompañamos en la mejor elección para tus proyectos. Encuentra orientación y soluciones para trabajar
+                        con instrumentos de medición de forma adecuada,
+                        según las necesidades de tu empresa.
+                        </p>
+
+                        <a href="contacto.html" class="servicio-enlace">
+                            Hablar con un asesor <span>↗</span>
+                        </a>
+                    </article>
+
+
+<article class="servicio-card">
+                        <div class="servicio-card-top">
+                            <span class="servicio-icono">
+                                <svg viewBox="0 0 48 48" aria-hidden="true">
+                                    <path d="M11 8h19l8 8v24H11z"></path>
+                                    <path d="M30 8v9h8M17 24h14M17 30h14M17 36h9"></path>
+                                </svg>
+                            </span>
+                            <span class="servicio-card-numero">06</span>
+                        </div>
+
+                        <h3>Documentación técnica y Acreditaciones</h3>
+                        <p>
+                            Consulte por certificaciones y documentación para sus instrumentos de medición
+                        </p>
+
+                        <a href="tienda.html" class="servicio-enlace">
+                            Explorar productos <span>↗</span>
+                        </a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOQUE VISUAL -->
+        <section class="servicios-industria">
+            <div class="servicios-container industria-grid">
+
+                <div class="industria-visual">
+                    <img
+                        src="img/hi98130hanna.png"
+                        alt="Instrumentación para medición y control de calidad"
+                        loading="lazy"
+                        onerror="this.style.display='none'; this.parentElement.classList.add('sin-imagen');">
+
+                    <div class="industria-etiqueta">
+                        <span>TECNOLOGÍA</span>
+                        <strong>Aplicada a resultados reales</strong>
+                    </div>
+                </div>
+
+                <div class="industria-contenido">
+                    <span class="servicios-kicker">SOLUCIONES POR SECTOR</span>
+
+                    <h2>La medición correcta comienza con la solución adecuada.</h2>
+
+                    <p>
+                        Cada proceso tiene sus propios requerimientos.
+                        En Tecfresh puedes consultar alternativas de
+                        instrumentación para diferentes aplicaciones.
+                    </p>
+
+                    <div class="industria-lista">
+                        <div>
+                            <span>✓</span>
+                            <div>
+                                <strong>Agricultura y Agroindustria</strong>
+                                <p>Monitoreo de suelo, humedad, clima y cultivos.</p>
+                            </div>
+                        </div>
+
+                        <div>
+                            <span>✓</span>
+                            <div>
+                                <strong>Alimentos y Bebidas</strong>
+                                <p>Instrumentos para medición y control de procesos.</p>
+                            </div>
+                        </div>
+
+                        <div>
+                            <span>✓</span>
+                            <div>
+                                <strong>Laboratorios</strong>
+                                <p>Equipos para análisis y mediciones especializadas.</p>
+                            </div>
+                        </div>
+
+                        <div>
+                            <span>✓</span>
+                            <div>
+                                <strong>Agua y ambiente</strong>
+                                <p>Alternativas para evaluar parámetros ambientales.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="tienda.html" class="btn-servicios btn-azul">
+                        Explorar instrumentos <span>↗</span>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PROCESO -->
+        <section class="servicios-proceso">
+            <div class="servicios-container">
+
+                <div class="servicios-titulo-seccion centrado">
+                    <span class="servicios-kicker">CÓMO EMPEZAR</span>
+                    <h2>Te acompañamos en el proceso.</h2>
+                    <p>
+                        Cuéntanos qué necesitas medir y evaluemos
+                        juntos la alternativa adecuada.
+                    </p>
+                </div>
+
+                <div class="proceso-grid">
+                    <article>
+                        <span class="proceso-numero">01</span>
+                        <h3>Cuéntanos tu necesidad</h3>
+                        <p>Indica tu aplicación, proceso o equipo.</p>
+                    </article>
+
+                    <article>
+                        <span class="proceso-numero">02</span>
+                        <h3>Evaluamos alternativas</h3>
+                        <p>Identificamos opciones que se ajusten a tu requerimiento.</p>
+                    </article>
+
+                    <article>
+                        <span class="proceso-numero">03</span>
+                        <h3>Recibe orientación</h3>
+                        <p>Te brindamos información para continuar con tu consulta.</p>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PREGUNTAS FRECUENTES -->
+        <section class="servicios-faq">
+            <div class="servicios-container faq-grid">
+
+                <div class="faq-intro">
+                    <span class="servicios-kicker">PREGUNTAS FRECUENTES</span>
+                    <h2>¿Tienes alguna consulta?</h2>
+                    <p>
+                        Encuentra respuestas a preguntas habituales
+                        sobre nuestros servicios y equipos.
+                    </p>
+
+                    <a href="contacto.html" class="servicio-enlace">
+                        Enviar una consulta <span>↗</span>
+                    </a>
+                </div>
+
+                <div class="faq-lista">
+
+                    <details>
+                        <summary>
+                            ¿Cómo sé qué instrumento necesito?
+                            <span>+</span>
+                        </summary>
+                        <p>
+                            Comparte el parámetro que necesitas medir,
+                            el tipo de muestra y la aplicación. Así podremos
+                            orientarte sobre las alternativas disponibles.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>
+                            ¿Puedo consultar por la calibración de mi equipo?
+                            <span>+</span>
+                        </summary>
+                        <p>
+                            Sí. Envíanos la marca, el modelo y el tipo
+                            de instrumento para consultar las opciones
+                            de calibración disponibles.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>
+                            ¿Ofrecen soporte para equipos que ya tengo?
+                            <span>+</span>
+                        </summary>
+                        <p>
+                            Puedes enviarnos los datos del equipo y
+                            describir tu necesidad para consultar la
+                            disponibilidad de soporte.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>
+                            ¿Dónde encuentro las fichas técnicas?
+                            <span>+</span>
+                        </summary>
+                        <p>
+                            Visita nuestra tienda y consulta la información
+                            disponible en la ficha de cada producto.
+                        </p>
+                    </details>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA FINAL -->
+        <section class="servicios-cta">
+            <div class="servicios-container servicios-cta-inner">
+
+                <div class="cta-decoracion"></div>
+
+                <div class="cta-texto">
+                    <span class="servicios-kicker">HABLEMOS DE TU PROYECTO</span>
+                    <h2>Encuentra la solución<br>de medición que necesitas.</h2>
+                    <p>
+                        Nuestro equipo puede orientarte sobre instrumentos
+                        y servicios según tu aplicación.
+                    </p>
+                </div>
+
+                <div class="cta-acciones">
+                    <a href="contacto.html" class="btn-servicios btn-verde">
+                        Contactar con Tecfresh <span>↗</span>
+                    </a>
+                    <a href="tienda.html" class="cta-link-secundario">
+                        Ver catálogo de productos →
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+<!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+
+      <!-- BRAND -->
+      <div class="footer-brand">
+
+
+        <p>
+          Innovación tecnológica para agricultura inteligente,
+          automatización, monitoreo IoT y soluciones profesionales.
+        </p>
+
+        <div class="footer-socials">
+          <a href="#">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+
+          <a href="#">
+            <i class="fab fa-youtube"></i>
+          </a>
+
+          <a href="#">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- NAVEGACION -->
+      <div class="footer-column">
+
+        <h3>Navegación</h3>
+
+        <a href="#">Inicio</a>
+        <a href="#">Productos</a>
+        <a href="#">Categorías</a>
+        <a href="#">Empresas</a>
+        <a href="#">Contacto</a>
+
+      </div>
+
+      <!-- ATENCION -->
+      <div class="footer-column">
+        <h3>Atención al Cliente</h3>
+        <p>Lun - Vie: 8:30 am - 6:00 pm</p>
+        <p>Sáb: 9:00 am - 1:00 pm</p>
+        <a href="#">
+          Libro de Reclamaciones
+        </a>
+
+      </div>
+
+      <!-- CONTACTO -->
+      <div class="footer-column">
+        <h3>Contacto Oficial</h3>
+        <p>RUC: 20500000001</p>
+        <p>+51 999 999 999</p>
+        <p>ventas@tecfresh.com</p>
+        <p>Lima, Perú</p>
+        <div class="payments">
+          <span>VISA</span>
+          <span>MasterCard</span>
+          <span>Yape</span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- FOOTER BOTTOM -->
+
+    <div class="footer-bottom">
+      <div class="footer-links">
+        <a href="#">Términos y Condiciones</a>
+        <a href="#">Política de Privacidad</a>
+        <a href="#">Cookies</a>
+      </div>
+
+      <div class="footer-copy">
+
+        © 2026 Tecfresh.com — Todos los derechos reservados.
+      </div>
+
+    </div>
+
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+  <script src="supabase.js"></script>
+  <script src="productosweb.js"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>

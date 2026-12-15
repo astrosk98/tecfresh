@@ -1,0 +1,580 @@
+
+/* =========================================================
+   TECFRESH - BIBLIOTECA
+   biblioteca.css
+========================================================= */
+
+/* =========================
+   CONTENEDOR
+========================= */
+
+.library-main {
+    width: 100%;
+    background: #f8f7f8;
+    color: #152b45;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.library-container,
+.library-container * {
+    box-sizing: border-box;
+}
+
+.library-container {
+    width: min(1450px, 94%);
+    margin: 0 auto;
+    padding: 50px 0 75px;
+}
+
+/* =========================
+   VOLVER
+========================= */
+
+.library-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 35px;
+    color: #075baa;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.library-back:hover {
+    color: #003d7b;
+}
+
+/* =========================
+   ENCABEZADO
+========================= */
+
+.library-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.library-eyebrow {
+    display: block;
+    margin-bottom: 12px;
+    color: #009b45;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+}
+
+.library-heading h2 {
+    margin: 0;
+    color: #152b45;
+    font-size: clamp(26px, 3vw, 36px);
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+.library-heading > p {
+    max-width: 380px;
+    margin: 0;
+    color: #62758d;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* =========================
+   BUSCADOR
+========================= */
+
+.library-search {
+    width: 100%;
+    min-height: 56px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 6px 7px 6px 20px;
+    margin-bottom: 24px;
+
+    background: #ffffff;
+    border: 1px solid #dfe7f0;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(15, 40, 70, 0.04);
+}
+
+.library-search > i {
+    color: #8295aa;
+    font-size: 17px;
+}
+
+.library-search input {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    height: 42px;
+    padding: 0;
+    border: 0;
+    outline: none;
+    background: transparent;
+    color: #152b45;
+    font-size: 14px;
+}
+
+.library-search input::placeholder {
+    color: #91a0b2;
+}
+
+.library-search button {
+    height: 42px;
+    padding: 0 25px;
+    border: 0;
+    border-radius: 7px;
+    background: #075baa;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.library-search button:hover {
+    background: #064783;
+}
+
+/* =========================
+   FILTROS
+========================= */
+
+.library-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+.library-filters button {
+    padding: 10px 16px;
+    border: 1px solid #dce5ef;
+    border-radius: 30px;
+    background: #ffffff;
+    color: #4b6079;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.library-filters button:hover {
+    border-color: #075baa;
+    color: #075baa;
+}
+
+.library-filters button.active {
+    border-color: #075baa;
+    background: #075baa;
+    color: #ffffff;
+}
+
+/* =========================
+   CONTADOR
+========================= */
+
+.library-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 18px 0;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #e1e8f0;
+}
+
+#libraryCounter {
+    color: #253b55;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.library-toolbar-label {
+    color: #8a9aae;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+/* =========================================================
+   GRID DOCUMENTAL
+========================================================= */
+
+.library-document-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+}
+
+/* =========================
+   TARJETA DOCUMENTO
+========================= */
+
+.library-document-card {
+    min-width: 0;
+    min-height: 290px;
+    display: flex;
+    flex-direction: column;
+    padding: 25px 22px 20px;
+
+    background: #ffffff;
+    border: 1px solid #dfe7f0;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 18px rgba(15, 40, 70, 0.035);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.library-document-card:hover {
+    transform: translateY(-3px);
+    border-color: #c4d7eb;
+    box-shadow: 0 10px 25px rgba(15, 40, 70, 0.08);
+}
+
+/* ICONO */
+
+.library-document-icon {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    font-size: 22px;
+}
+
+.library-document-icon.manual {
+    color: #ef4444;
+    background: #fff0f0;
+}
+
+.library-document-icon.catalog {
+    color: #0871d4;
+    background: #edf4ff;
+}
+
+.library-document-icon.spec {
+    color: #009b50;
+    background: #eaf8ef;
+}
+
+.library-document-icon.cert {
+    color: #e89a14;
+    background: #fff7e8;
+}
+
+.library-document-icon.guide {
+    color: #8653dc;
+    background: #f2eaff;
+}
+
+.library-document-icon.homolog {
+    color: #2699bc;
+    background: #eaf6fa;
+}
+
+/* ETIQUETA */
+
+.library-document-label {
+    margin-bottom: 12px;
+    color: #009b45;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+/* TITULO */
+
+.library-document-card h3 {
+    margin: 0 0 14px;
+    color: #15385f;
+    font-size: 18px;
+    line-height: 1.4;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+/* DESCRIPCIÓN */
+
+.library-document-card p {
+    margin: 0;
+    color: #62758d;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* =========================
+   PIE DE TARJETA
+========================= */
+
+.library-document-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    margin-top: auto;
+    padding-top: 18px;
+
+    border-top: 1px solid #e6edf5;
+}
+
+.library-document-type {
+    color: #8a9aae;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* DESCARGAR */
+
+.library-download {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #075baa;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.library-download:hover {
+    color: #003d7b;
+}
+
+.library-download i {
+    font-size: 13px;
+}
+
+.library-download.disabled {
+    color: #a8b4c2;
+    pointer-events: none;
+}
+
+/* VIDEO */
+
+.library-video-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 14px;
+    color: #075baa;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.library-video-link:hover {
+    color: #003d7b;
+}
+
+/* =========================
+   SIN DOCUMENTOS
+========================= */
+
+.library-empty {
+    padding: 60px 20px;
+    text-align: center;
+    background: #ffffff;
+    border: 1px solid #dfe7f0;
+    border-radius: 14px;
+}
+
+.library-empty[hidden] {
+    display: none !important;
+}
+
+.library-empty > i {
+    margin-bottom: 20px;
+    color: #9aacbf;
+    font-size: 40px;
+}
+
+.library-empty h3 {
+    margin: 0 0 12px;
+    color: #15385f;
+    font-size: 21px;
+}
+
+.library-empty p {
+    margin: 0;
+    color: #71839a;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .library-document-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .library-document-card {
+        min-height: 270px;
+    }
+
+}
+
+/* =========================================================
+   TABLET PEQUEÑA
+========================================================= */
+
+@media (max-width: 768px) {
+
+    .library-container {
+        width: 92%;
+        padding: 35px 0 50px;
+    }
+
+    .library-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+    }
+
+    .library-heading h2 {
+        font-size: 28px;
+    }
+
+    .library-heading > p {
+        font-size: 13px;
+    }
+
+    .library-filters {
+        gap: 8px;
+    }
+
+    .library-filters button {
+        padding: 9px 13px;
+        font-size: 11px;
+    }
+
+}
+
+/* =========================================================
+   CELULAR
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .library-container {
+        width: 90%;
+        padding: 30px 0 40px;
+    }
+
+    .library-back {
+        margin-bottom: 25px;
+        font-size: 12px;
+    }
+
+    .library-heading {
+        margin-bottom: 25px;
+    }
+
+    .library-heading h2 {
+        font-size: 25px;
+    }
+
+    .library-search {
+        min-height: 50px;
+        gap: 10px;
+        padding-left: 14px;
+    }
+
+    .library-search input {
+        font-size: 12px;
+    }
+
+    .library-search button {
+        height: 38px;
+        padding: 0 15px;
+        font-size: 12px;
+    }
+
+    /* FILTROS DESPLAZABLES */
+
+    .library-filters {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding-bottom: 8px;
+        scrollbar-width: thin;
+    }
+
+    .library-filters button {
+        flex-shrink: 0;
+    }
+
+    .library-toolbar {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .library-toolbar-label {
+        font-size: 9px;
+    }
+
+    /* UNA TARJETA POR FILA */
+
+    .library-document-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 15px;
+    }
+
+    .library-document-card {
+        min-height: 0;
+        padding: 22px 20px 18px;
+    }
+
+    .library-document-icon {
+        width: 48px;
+        height: 48px;
+        margin-bottom: 20px;
+    }
+
+    .library-document-card h3 {
+        font-size: 17px;
+    }
+
+    .library-document-card p {
+        font-size: 13px;
+    }
+
+}
+
+/* =========================================================
+   CELULAR PEQUEÑO
+========================================================= */
+
+@media (max-width: 380px) {
+
+    .library-document-card {
+        padding: 20px 17px 17px;
+    }
+
+    .library-document-footer {
+        gap: 10px;
+    }
+
+    .library-download {
+        font-size: 11px;
+    }
+
+}

@@ -1,0 +1,668 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Tecfresh</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="contacto.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- TOPBAR TECFRESH -->
+    <div class="topbar">
+        <div class="topbar-right">
+
+            <div class="top-dropdown">
+                <span data-lang="deliverToPeru" class="top-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Entregar en Perú
+                </span>
+            </div>
+
+            <div class="top-dropdown">
+                <span class="top-item" id="currentLanguage">ES</span>
+                <div class="top-dropdown-content">
+                    <a href="#" onclick="changeLanguage('es');return false;">Español</a>
+                    <a href="#" onclick="changeLanguage('en');return false;">English</a>
+                </div>
+            </div>
+
+            <div class="top-dropdown">
+                <span class="top-item" id="currentCurrency">PEN</span>
+                <div class="top-dropdown-content">
+                    <a href="#" onclick="changeCurrency('PEN');return false;">Soles (PEN)</a>
+                    <a href="#" onclick="changeCurrency('USD');return false;">Dólares (USD)</a>
+                </div>
+            </div>
+
+            <a href="#" class="top-item"><i class="fa-solid fa-cart-shopping"></i> Carrito</a>
+            <a href="#" class="top-item">Iniciar sesión</a>
+            <a href="#" class="create-account">Crear cuenta</a>
+
+        </div>
+    </div>
+
+  <!-- CABECERA -->
+  <header class="header">
+
+  <!-- LOGO -->
+  <div class="header-left">
+    <a href="index.html">
+      <img
+        class="logo-img"
+        src="img/logo.tecfresh.webp"
+        alt="TECFRESH - Soluciones para la agroindustria"
+      >
+    </a>
+  </div>
+
+  <!-- BUSCADOR -->
+  <div class="header-search">
+
+    <div class="search-box">
+      <i class="fas fa-search"></i>
+
+      <input
+  id="searchNews"
+  type="search"
+  placeholder="Buscar noticias..."
+  aria-label="Buscar noticias"
+>
+
+      <button type="button">Buscar</button>
+    </div>
+
+    <div id="searchDropdown" class="search-dropdown">
+      <div id="searchPreview" class="search-preview"></div>
+      <div id="searchResults" class="search-results"></div>
+    </div>
+
+  </div>
+
+  <!-- MENÚ PRINCIPAL -->
+  <div class="header-right">
+
+    <nav class="menu">
+      <a href="index.html">Inicio</a>
+      <a href="tienda.html">Tienda</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="blog.html">Blog</a>
+      <a href="tecfreshnews.html" aria-current="page">TecfreshNews</a>
+      <a href="documentos.html" data-lang="documents">Documentos</a>
+    </nav>
+
+  </div>
+
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="tecfreshnews.css">
+</header>
+
+  <main class="tn-page">
+
+
+<!-- HERO -->
+<section class="contacto-hero">
+
+    <div class="contacto-hero-container">
+
+        <div class="contacto-hero-content">
+
+            <span class="contacto-tag">
+                <span class="contacto-tag-dot"></span>
+                ESTAMOS AQUÍ PARA AYUDARTE
+            </span>
+
+            <h1>
+                Conversemos sobre<br>
+                <span>tus necesidades<br>de medición.</span>
+            </h1>
+
+            <p>
+                En Tecfresh te acompañamos en la búsqueda de soluciones
+                de medición para agricultura, laboratorio e industria
+                alimentaria. Nuestro equipo está listo para asesorarte.
+            </p>
+
+            <div class="contacto-hero-buttons">
+
+                <a href="#formulario" class="contacto-btn-primary">
+                    Enviar consulta
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="#ubicacion" class="contacto-btn-outline">
+                    Nuestra ubicación
+                    <i class="fa-solid fa-location-dot"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="contacto-hero-visual">
+
+            <div class="contacto-visual-card">
+
+                <div class="contacto-visual-icon">
+                    <i class="fa-solid fa-headset"></i>
+                </div>
+
+                <span class="contacto-visual-label">
+                    TECFRESH
+                </span>
+
+                <h2>
+                    Soluciones.<br>
+                    Asesoría.<br>
+                    Confianza.
+                </h2>
+
+                <p>
+                    Tecnología e instrumentación para
+                    tomar mejores decisiones.
+                </p>
+
+                <div class="contacto-visual-line"></div>
+
+                <div class="contacto-visual-bottom">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>Medición precisa, decisiones informadas.</span>
+                </div>
+
+            </div>
+
+            <div class="contacto-decoration-circle"></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- AREAS DE CONTACTO -->
+<section class="contacto-areas">
+
+    <div class="contacto-container">
+
+        <div class="contacto-section-heading">
+
+            <span>ATENCIÓN ESPECIALIZADA</span>
+
+            <h2>
+                Estamos contigo<br>
+                <strong>en cada etapa.</strong>
+            </h2>
+
+            <p>
+                Nuestro equipo está preparado para atender tus consultas
+                y acompañarte desde la elección del equipo hasta
+                su utilización.
+            </p>
+
+        </div>
+
+
+        <div class="contacto-cards">
+
+            <!-- VENTAS -->
+            <div class="contacto-card">
+
+                <div class="contacto-card-icon icon-ventas">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+
+                <span class="contacto-card-label">
+                    ASESORÍA COMERCIAL
+                </span>
+
+                <h3>Ventas</h3>
+
+                <p>
+                    Te ayudamos a encontrar los equipos e instrumentos
+                    adecuados para tus necesidades de medición.
+                </p>
+
+                <a href="#formulario">
+                    Consultar sobre equipos
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <!-- SERVICIO TECNICO -->
+            <div class="contacto-card">
+
+                <div class="contacto-card-icon icon-servicio">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                </div>
+
+                <span class="contacto-card-label">
+                    SOPORTE ESPECIALIZADO
+                </span>
+
+                <h3>Servicio técnico</h3>
+
+                <p>
+                    Atención técnica, calibración, mantenimiento
+                    y soporte para nuestros instrumentos.
+                </p>
+
+                <a href="servicios.html">
+                    Conocer servicios
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <!-- LOGISTICA -->
+            <div class="contacto-card">
+
+                <div class="contacto-card-icon icon-logistica">
+                    <i class="fa-solid fa-box"></i>
+                </div>
+
+                <span class="contacto-card-label">
+                    ATENCIÓN Y SEGUIMIENTO
+                </span>
+
+                <h3>Logística</h3>
+
+                <p>
+                    Consultas sobre pedidos, entregas,
+                    disponibilidad y seguimiento de productos.
+                </p>
+
+                <a href="#formulario">
+                    Consultar mi pedido
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- INFORMACION + FORMULARIO -->
+<section class="contacto-form-section" id="formulario">
+
+    <div class="contacto-form-container">
+
+        <!-- PANEL INFORMACION -->
+        <div class="contacto-info-panel">
+
+            <span class="contacto-info-tag">
+                CONTACTO TECFRESH
+            </span>
+
+            <h2>
+                Queremos<br>
+                <span>escucharte.</span>
+            </h2>
+
+            <p>
+                Escríbenos y nuestro equipo se pondrá en contacto
+                contigo para atender tu consulta.
+            </p>
+
+
+            <div class="contacto-info-list">
+
+                <a href="tel:+51 (01) 370 5481"
+                   class="contacto-info-item">
+
+                    <div class="contacto-info-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+
+                    <div>
+                        <small>LLÁMANOS</small>
+                        <strong>+51 (01) 370 5481</strong>
+                    </div>
+
+                </a>
+
+
+                <a href="mailto:ventas@tecfresh.com"
+                   class="contacto-info-item">
+
+                    <div class="contacto-info-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+
+                    <div>
+                        <small>ESCRÍBENOS</small>
+                        <strong>Ventas@tecfresh.com</strong>
+                    </div>
+
+                </a>
+
+
+                <div class="contacto-info-item">
+
+                    <div class="contacto-info-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+
+                    <div>
+                        <small>VISÍTANOS</small>
+                        <strong>
+                            Calle Juana Riofrio 197,
+                            oficina 401
+                        </strong>
+                        <span>San Miguel, Lima, Perú</span>
+                    </div>
+
+                </div>
+
+
+                <div class="contacto-info-item">
+
+                    <div class="contacto-info-icon">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+
+                    <div>
+                        <small>HORARIO DE ATENCIÓN</small>
+                        <strong>Lunes a viernes 9:00 - 18:00p.m.</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="contacto-social">
+
+                <span>SÍGUENOS</span>
+
+                <div class="contacto-social-links">
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FORMULARIO -->
+        <div class="contacto-form-card">
+
+            <div class="contacto-form-heading">
+
+                <span>FORMULARIO DE CONTACTO</span>
+
+                <h3>Cuéntanos qué necesitas</h3>
+
+                <p>
+                    Completa tus datos y envíanos tu consulta.
+                </p>
+
+            </div>
+
+
+            <form id="contactoForm">
+
+                <div class="contacto-fields">
+
+                    <div class="contacto-field">
+
+                        <label>Nombre completo *</label>
+
+                        <input type="text"
+                               name="nombre"
+                               placeholder="Tu nombre"
+                               required>
+
+                    </div>
+
+
+                    <div class="contacto-field">
+
+                        <label>Empresa</label>
+
+                        <input type="text"
+                               name="empresa"
+                               placeholder="Nombre de tu empresa">
+
+                    </div>
+
+
+                    <div class="contacto-field">
+
+                        <label>Correo electrónico *</label>
+
+                        <input type="email"
+                               name="email"
+                               placeholder="correo@empresa.com"
+                               required>
+
+                    </div>
+
+
+                    <div class="contacto-field">
+
+                        <label>Teléfono *</label>
+
+                        <input type="tel"
+                               name="telefono"
+                               placeholder="+51"
+                               required>
+
+                    </div>
+
+
+                    <div class="contacto-field contacto-field-full">
+
+                        <label>Área de consulta *</label>
+
+                        <select name="area" required>
+
+                            <option value="" selected disabled>
+                                Selecciona una opción
+                            </option>
+
+                            <option>Agricultura y suelo</option>
+                            <option>Agua y riego</option>
+                            <option>Industria alimentaria</option>
+                            <option>Laboratorio</option>
+                            <option>Clima y meteorología</option>
+                            <option>Servicio técnico</option>
+                            <option>Calibración</option>
+                            <option>Logística y pedidos</option>
+                            <option>Otros</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="contacto-field contacto-field-full">
+
+                        <label>Mensaje *</label>
+
+                        <textarea name="mensaje"
+                                  rows="5"
+                                  placeholder="Escribe aquí tu consulta..."
+                                  required></textarea>
+
+                    </div>
+
+                </div>
+
+
+                <label class="contacto-aceptacion">
+
+                    <input type="checkbox" required>
+
+                    <span>
+                        Acepto que Tecfresh se comunique conmigo
+                        para atender mi solicitud.
+                    </span>
+
+                </label>
+
+
+                <button type="submit" class="contacto-submit">
+
+                    Enviar mensaje
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+                <div id="contactoMensaje"></div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- UBICACION -->
+<section class="contacto-ubicacion" id="ubicacion">
+
+    <div class="contacto-ubicacion-container">
+
+        <div class="contacto-ubicacion-heading">
+
+            <span>NUESTRA UBICACIÓN</span>
+
+            <h2>
+                Encuéntranos<br>
+                <strong>en Lima, Perú.</strong>
+            </h2>
+
+            <p>
+                Estamos ubicados en San Miguel.
+                Será un gusto atenderte.
+            </p>
+
+        </div>
+
+
+        <div class="contacto-map">
+
+            <iframe
+                src="https://www.google.com/maps?q=Calle%20Juana%20Riofrio%20197%20San%20Miguel%20Lima%20Peru&output=embed"
+                width="100%"
+                height="430"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+
+        </div>
+
+
+        <div class="contacto-address">
+
+            <div class="contacto-address-icon">
+                <i class="fa-solid fa-location-dot"></i>
+            </div>
+
+            <div>
+                <strong>Tecfresh SAC</strong>
+
+                <p>
+                    Calle Juana Riofrio 197, oficina 401,
+                    San Miguel, Lima 15087, Perú
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CIERRE -->
+<section class="contacto-final">
+
+    <div class="contacto-final-container">
+
+        <div>
+
+            <span>TECFRESH · SOLUCIONES PARA LA AGROINDUSTRIA</span>
+
+            <h2>
+                Tecnología para medir.<br>
+                Información para decidir.
+            </h2>
+
+        </div>
+
+        <a href="#formulario">
+            Contactar con Tecfresh
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+</section>
+
+
+<footer class="contacto-footer">
+
+    <div class="contacto-footer-container">
+
+        <strong>TECFRESH</strong>
+
+        <span>
+            Soluciones para la agroindustria.
+        </span>
+
+        <span>
+            © Tecfresh SAC
+        </span>
+
+    </div>
+
+</footer>
+
+
+<script src="contacto.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tecfresh - Equipos e instrumentos de medición para la agroindustria</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <link rel="icon" type="image/png" href="img/simbol.png">
+  <link rel="stylesheet" href="styles.css">
+
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+
+
+  <!-- TOPBAR TECFRESH -->
+    <div class="topbar">
+        <div class="topbar-right">
+
+            <div class="top-dropdown">
+                <span data-lang="deliverToPeru" class="top-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Entregar en Perú
+                </span>
+            </div>
+
+            <div class="top-dropdown">
+                <span class="top-item" id="currentLanguage">ES</span>
+                <div class="top-dropdown-content">
+                    <a href="#" onclick="changeLanguage('es');return false;">Español</a>
+                    <a href="#" onclick="changeLanguage('en');return false;">English</a>
+                </div>
+            </div>
+
+            <div class="top-dropdown">
+                <span class="top-item" id="currentCurrency">PEN</span>
+                <div class="top-dropdown-content">
+                    <a href="#" onclick="changeCurrency('PEN');return false;">Soles (PEN)</a>
+                    <a href="#" onclick="changeCurrency('USD');return false;">Dólares (USD)</a>
+                </div>
+            </div>
+
+            <a href="#" class="top-item"><i class="fa-solid fa-cart-shopping"></i> Carrito</a>
+            <a href="#" class="top-item">Iniciar sesión</a>
+            <a href="#" class="create-account">Crear cuenta</a>
+
+        </div>
+    </div>
+
+
+  <!-- ======================================================
+     HEADER
+====================================================== -->
+
+  <header class="header">
+
+    <div class="header-left">
+      <img class="logo-img" src="img/logo.tecfresh.webp">
+    </div>
+
+    <div class="header-search">
+
+    <div class="search-box">
+        <i class="fas fa-search"></i>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Buscar equipos, marcas, parámetros o aplicaciones..."
+        >
+
+        <button>Buscar</button>
+    </div>
+
+    <div id="searchDropdown" class="search-dropdown">
+
+        <div
+            id="searchPreview"
+            class="search-preview">
+        </div>
+
+        <div
+            id="searchResults"
+            class="search-results">
+        </div>
+
+    </div>
+
+</div>
+    <div class="header-right">
+
+      <nav class="menu">
+        <a href="index.html" data-lang="home">Inicio</a>
+        <a href="tienda.html" data-lang="shop">Tienda</a>
+        <a href="servicios.html" data-lang="services">Servicios</a>
+        <a href="contacto.html" data-lang="contact">Contacto</a>
+        <a href="nosotros.html" data-lang="about">Nosotros</a>
+        <a href="blog.html" data-lang="blog">Blog</a>
+        <a href="tecfreshnews.html" data-lang="tecfreshnews">TecfreshNews</a>
+        <a href="documentos.html" data-lang="documents">Documentos</a>
+      </nav>
+
+    </div>
+
+  </header>
+
+  <!-- ======================================================
+     TOP MENU
+====================================================== -->
+
+  <div class="top-menu">
+
+    <!-- IZQUIERDA -->
+
+    <div class="top-menu-left">
+
+      <div class="mega-dropdown categories-dropdown">
+        
+        <button data-lang="allCategories" class="menu-btn">
+        Todas las categorías</button>
+
+        <!-- PEGA TU MENU AQUÍ -->
+
+        <div class="mega-menu categories-menu">
+
+          <div class="ecommerce-menu">
+
+            <!-- SIDEBAR -->
+
+            <div class="menu-sidebar">
+
+              <div class="menu-item active" data-title="Parámetro"
+                data-sub="Acidez,Ácido paracético,Alcalinidad,Alcohol,Aluminio,Amoníaco,Amonio,Boro,Brix,Bromo,Bromuro,Cadmio,Calcio,Cianuro,Cloro,Cloruro,Cobre,Color,Conductividad,Cromo,Demanda química de oxígeno,Dióxido de azufre,Dióxido de carbono,Dióxido de cloro,Dureza"
+                data-image="img/212.webp">
+
+                Parámetro
+                <span>›</span>
+
+              </div>
+
+              <div class="menu-item" data-title="Tipo"
+                data-sub="Accesorios,Electrodos y Sensores,Equipos de laboratorio,Espectrofotómetros,Fotómetros,Instrumentos o Equipos de campo,Material de laboratorio,Medidores de bolsillo,Medidores de mesa o fijos,Medidores portátiles,Multiparamétricos,Reactivos,Repuestos,Soluciones buffer y otros,Test rápidos,Tituladores"
+                data-image="img/HI98130.webp">
+
+                Tipo
+                <span>›</span>
+
+              </div>
+
+              <div class="menu-item" data-title="Uso" data-sub="Agua,Alimentos,Clima,Laboratorio,Planta,Suelo"
+                data-image="img/2312.webp">
+
+                Uso
+                <span>›</span>
+
+              </div>
+
+              <div class="menu-item" data-title="Marca"
+                data-sub="Hanna,Baxlo,Isolab,Atago,Hach,Lamotte,Meter Group,SpotOn,SE,Ritherm,Spectrum,Lutron,Kestrel,GoGo,Felix,Extech,HoBo,Irrometer,Horiba,Tecfresh,Whatman,Wagner,AMS,Control Company,Gastec"
+                data-image="img/2312.webp">
+
+                Marca
+                <span>
+
+
+                </span>
+
+              </div>
+
+            </div>
+
+            <!-- CONTENIDO -->
+
+            <div class="menu-main">
+
+              <span class="menu-badge">
+
+                TECFRESH SOLUTIONS
+
+              </span>
+
+              <h2 id="menuTitle">
+
+                Agricultura
+
+              </h2>
+
+              <div class="subcategories" id="subCategories">
+
+              </div>
+
+              <div class="featured-product">
+
+                <img id="menuImage" src="img/212.webp">
+
+                <div>
+
+                  <h3>
+
+                    Producto recomendado
+
+                  </h3>
+
+                  <p>
+
+                    Equipos profesionales para agricultura.
+
+                  </p>
+
+                  <button>
+
+                    Ver productos →
+
+                  </button>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- DERECHA -->
+
+    <div class="top-menu-right">
+
+      <!-- DISTRIBUIDORES -->
+
+      
+
+      <!-- PEDIDOS -->
+
+      <div class="mega-dropdown">
+
+        <a href="#" class="menu-link" data-lang="orders">
+          Pedidos y logística
+        </a>
+
+        <div class="mega-menu small-menu">
+
+          <div class="mega-simple-content">
+
+            <!-- TEXTO IZQUIERDA -->
+
+            <div class="mega-info">
+
+              <span class="mega-tag">
+
+                LOGÍSTICA INTELIGENTE
+
+              </span>
+
+              <h2>
+
+                Seguimiento en tiempo real
+
+              </h2>
+
+              <p>
+
+                Monitorea el estado de tus pedidos, tiempos de entrega,
+                ubicación y soporte especializado para equipos e instrumentos.
+
+              </p>
+
+
+              <!-- BENEFICIOS -->
+
+              <div class="mega-features">
+
+                <div class="feature-item">
+
+                  <i class="fas fa-truck"></i>
+
+                  <span>
+                    Entrega rápida
+                  </span>
+
+                </div>
+
+                <div class="feature-item">
+
+                  <i class="fas fa-location-dot"></i>
+
+                  <span>
+                    Rastreo GPS
+                  </span>
+
+                </div>
+
+                <div class="feature-item">
+
+                  <i class="fas fa-headset"></i>
+
+                  <span>
+                    Soporte 24/7
+                  </span>
+
+                </div>
+
+              </div>
+
+
+              <!-- DATOS -->
+
+              <div class="mega-stats">
+
+                <div>
+
+                  <strong>+1500</strong>
+
+                  <span>Pedidos</span>
+
+                </div>
+
+                <div>
+
+                  <strong>98%</strong>
+
+                  <span>Entregas</span>
+
+                </div>
+
+                <div>
+
+                  <strong>24/7</strong>
+
+                  <span>Soporte</span>
+
+                </div>
+
+              </div>
+
+
+              <a href="#" class="mega-action">
+
+                Rastrear pedido →
+
+              </a>
+
+            </div>
+
+
+            <!-- IMAGEN DERECHA -->
+
+            <div class="mega-image">
+
+              <img src="img/1.png">
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- TRACKING -->
+
+      <div class="mega-dropdown">
+
+        <a href="#" class="menu-link" data-lang="tracking">
+          Tracking de pedidos
+        </a>
+
+        <div class="mega-menu small-menu">
+
+          <div class="mega-simple-content">
+
+            <div class="mega-info">
+
+              <span class="mega-tag">
+                SEGUIMIENTO EN VIVO
+              </span>
+
+              <h2>Tracking de pedidos</h2>
+
+              <p>
+                Consulta la ubicación y el estado actualizado de tus equipos durante todo el proceso de entrega.
+              </p>
+
+              <div class="tracking-steps">
+
+                <div class="step active">
+                  📦 Pedido confirmado
+                </div>
+
+                <div class="step active">
+                  🚚 En tránsito
+                </div>
+
+                <div class="step">
+                  🏢 Entrega programada
+                </div>
+
+                <div class="step">
+                  ✅ Entregado
+                </div>
+
+              </div>
+
+              <div class="mega-stats">
+
+                <div>
+                  <strong>98%</strong>
+                  <span>Entregas exitosas</span>
+                </div>
+
+                <div>
+                  <strong>24h</strong>
+                  <span>Actualización</span>
+                </div>
+
+              </div>
+
+              <a href="#" class="mega-action">
+                Rastrear pedido →
+              </a>
+
+            </div>
+
+            <div class="mega-image">
+              <img src="img/3.png">
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- CALIBRACIÓN -->
+
+      <div class="mega-dropdown">
+
+        <a href="#" class="menu-link" data-lang="calibration">
+          Servicio de calibración
+        </a>
+
+        <div class="mega-menu small-menu">
+
+          <div class="mega-simple-content">
+
+            <div class="mega-info">
+
+              <span class="mega-tag">
+                SERVICIO CERTIFICADO
+              </span>
+
+              <h2>Servicio de calibración</h2>
+
+              <p>
+                Asegura precisión y confiabilidad en tus equipos con servicios especializados.
+              </p>
+
+              <div class="service-flow">
+
+                <div>
+
+                  🔍
+
+                  <span>Inspección</span>
+
+                </div>
+
+                →
+
+                <div>
+
+                  ⚙️
+
+                  <span>Calibración</span>
+
+                </div>
+
+                →
+
+                <div>
+
+                  📄
+
+                  <span>Certificación</span>
+
+                </div>
+
+              </div>
+
+              <div class="mega-stats">
+
+                <div>
+
+                  <strong>+800</strong>
+
+                  <span>Equipos</span>
+
+                </div>
+
+                <div>
+
+                  <strong>99%</strong>
+
+                  <span>Precisión</span>
+
+                </div>
+
+              </div>
+
+              <a href="#" class="mega-action">
+                Solicitar servicio →
+              </a>
+
+            </div>
+
+            <div class="mega-image">
+              <img src="img/2.png">
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- NOVEDADES -->
+
+      <div class="mega-dropdown">
+
+        <a href="#" class="menu-link" >
+          Novedades
+        </a>
+
+        <div class="mega-menu small-menu">
+
+          <div class="mega-simple-content">
+
+            <div class="mega-info">
+
+              <span class="mega-tag">
+                Novedades y promociones
+              </span>
+
+              <h2>TECFRESHNEWS</h2>
+
+              <p>
+                Descubre equipos recién lanzados y promociones disponibles por tiempo limitado.
+              </p>
+
+              <div class="offer-list">
+
+                <div class="offer-item">
+
+                  🔥 Medidor PH Digital
+
+                  <span>-20%</span>
+
+                </div>
+
+                <div class="offer-item">
+
+                  ⭐ Refractómetro Óptico
+
+                  <span>-15%</span>
+
+                </div>
+
+                <div class="offer-item">
+
+                  🎯 Tensiómetro de suelo
+
+                  <span>-30%</span>
+
+                </div>
+
+              </div>
+
+              <a href="#" class="mega-action">
+                Ver ofertas →
+              </a>
+
+            </div>
+
+            <div class="mega-image">
+              <img src="img/1.png">
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="menu-overlay"></div>
+
+
+  <!-- ======================================================
+     FILTERS
+====================================================== -->
+
+  <section class="shop-layout">
+
+    <!-- SIDEBAR -->
+
+    <aside class="filters">
+      <h3 class="filters-title">
+        <i class="fa-solid fa-sliders"></i>
+        Filtros
+      </h3>
+      <div class="filter-group">
+
+        <button class="filter-toggle">
+
+          <span id="marcaTitulo">
+
+            Todas las marcas
+
+          </span>
+
+          <i class="fa-solid fa-chevron-down"></i>
+
+        </button>
+
+        <div class="filter-dropdown" id="marcaFiltro">
+
+        </div>
+
+      </div>
+
+
+      <div class="filter-group">
+
+        <button class="filter-toggle">
+
+          <span id="tipoTitulo">
+
+            Todos los tipos
+
+          </span>
+
+          <i class="fa-solid fa-chevron-down"></i>
+
+        </button>
+
+        <div class="filter-dropdown" id="tipoFiltro">
+
+        </div>
+
+      </div>
+
+
+      <div class="filter-group">
+
+        <button class="filter-toggle">
+
+          <span id="usoTitulo">
+
+            Todos los usos
+
+          </span>
+
+          <i class="fa-solid fa-chevron-down"></i>
+
+        </button>
+
+        <div class="filter-dropdown" id="usoFiltro">
+
+        </div>
+
+      </div>
+
+
+      <!-- FILTRO POR RANGO DE PRECIO -->
+
+      <div class="filter-price">
+
+        <h4>Rango de precio (US$)</h4>
+
+        <div class="price-inputs">
+
+          <div class="price-field">
+            <label for="precioMin">Desde</label>
+            <input
+              type="number"
+              id="precioMin"
+              min="0"
+              max="10000"
+              step="1"
+              value="0"
+            >
+          </div>
+
+          <div class="price-field">
+            <label for="precioMax">Hasta</label>
+            <input
+              type="number"
+              id="precioMax"
+              min="0"
+              max="10000"
+              step="1"
+              value="1000"
+            >
+          </div>
+
+        </div>
+
+        <div class="price-slider">
+          <div class="price-slider-track"></div>
+          <div class="price-slider-range" id="precioRango"></div>
+
+          <input
+            type="range"
+            id="precioMinSlider"
+            min="0"
+            max="10000"
+            step="10"
+            value="0"
+            aria-label="Precio mínimo"
+          >
+
+          <input
+            type="range"
+            id="precioMaxSlider"
+            min="0"
+            max="10000"
+            step="10"
+            value="1000"
+            aria-label="Precio máximo"
+          >
+        </div>
+
+        <div class="price-values">
+          <span id="precioMinTexto">US$ 0</span>
+          <span id="precioMaxTexto">US$ 1,000</span>
+        </div>
+
+        <p id="precioError" class="price-error" hidden></p>
+
+      </div>
+
+
+
+
+      <button class="btn-filtrar" onclick="filtrarProductos()">
+
+        Aplicar filtros
+
+      </button>
+
+
+      <button class="btn-limpiar" onclick="limpiarFiltros()">
+
+        Limpiar todo
+
+      </button>
+
+    </aside>
+
+    <!-- PRODUCTOS -->
+
+    <div class="products-content">
+
+      <div class="section-title">
+
+        <h2>Productos Destacados</h2>
+
+
+      </div>
+
+      <div class="products-grid" id="productosGrid">
+
+        <div class="loading-products">
+
+          Cargando productos...
+
+        </div>
+
+      </div>
+
+    </div> <!-- cierre products-content -->
+  </section> <!-- cierre shop-layout -->
+  
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+
+      <!-- BRAND -->
+      <div class="footer-brand">
+
+
+        <p>
+          Innovación tecnológica para agricultura inteligente,
+          automatización, monitoreo IoT y soluciones profesionales.
+        </p>
+
+        <div class="footer-socials">
+          <a href="#">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+
+          <a href="#">
+            <i class="fab fa-youtube"></i>
+          </a>
+
+          <a href="#">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- NAVEGACION -->
+      <div class="footer-column">
+
+        <h3>Navegación</h3>
+
+        <a href="#">Inicio</a>
+        <a href="#">Productos</a>
+        <a href="#">Categorías</a>
+        <a href="#">Empresas</a>
+        <a href="#">Contacto</a>
+
+      </div>
+
+      <!-- ATENCION -->
+      <div class="footer-column">
+        <h3>Atención al Cliente</h3>
+        <p>Lun - Vie: 8:30 am - 6:00 pm</p>
+        <p>Sáb: 9:00 am - 1:00 pm</p>
+        <a href="#">
+          Libro de Reclamaciones
+        </a>
+
+      </div>
+
+      <!-- CONTACTO -->
+      <div class="footer-column">
+        <h3>Contacto Oficial</h3>
+        <p>RUC: 20500000001</p>
+        <p>+51 999 999 999</p>
+        <p>ventas@tecfresh.com</p>
+        <p>Lima, Perú</p>
+        <div class="payments">
+          <span>VISA</span>
+          <span>MasterCard</span>
+          <span>Yape</span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- FOOTER BOTTOM -->
+
+    <div class="footer-bottom">
+      <div class="footer-links">
+        <a href="#">Términos y Condiciones</a>
+        <a href="#">Política de Privacidad</a>
+        <a href="#">Cookies</a>
+      </div>
+
+      <div class="footer-copy">
+
+        © 2026 Tecfresh.com — Todos los derechos reservados.
+      </div>
+
+    </div>
+
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+  <script src="supabase.js"></script>
+  <script src="productosweb.js"></script>
+  <script src="main.js"></script>
+
+</body>
+
+</html>

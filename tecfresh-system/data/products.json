@@ -1,0 +1,184 @@
+[
+  {
+    "id": 1,
+
+    "title": "Tensiómetro de humedad de suelo",
+
+    "price": 129,
+
+    "image": "img/212.webp",
+
+    "category": "sensores",
+
+    "description": "El tensiómetro SR de 30cm, proporciona al usuario información precisa sobre el estado de la humedad del suelo independientemente del tipo de suelo. El instrumento mide en centibares (cb) o kilopascales (kPa) de tensión hídrica del suelo..",
+
+    "longDescription": "El tensiómetro SR de 30cm proporciona al usuario información precisa sobre el estado de la humedad del suelo independientemente del tipo de suelo. El instrumento mide en centibares (cb) o kilopascales (kPa) de tensión hídrica del suelo. Este valor representa la energía que utiliza el sistema de raíces de una planta para extraer agua del suelo, ayudando a optimizar el riego y mejorar la productividad.",
+
+    "specifications": 
+    [
+
+      {
+        "name": "SKU",
+        "value": "SR-30"
+      },
+
+      {
+        "name": "Rango de medición",
+        "value": "0 a 100 cb"
+      },
+
+      {
+        "name": "Longitud",
+        "value": "30 cm"
+      },
+
+      {
+        "name": "Material",
+        "value": "PVC y cerámica"
+      },
+
+      {
+        "name": "Aplicación",
+        "value": "Agricultura y riego"
+      }
+
+    ]
+    
+    
+  },
+
+  {
+    "id": 2,
+
+    "title": "Refractómetro digital de Brix",
+
+    "price": 249,
+
+    "image": "img/2312.webp",
+
+    "category": "sensores",
+
+    "description": "Medición digital precisa de grados Brix.",
+
+    "longDescription": "El refractómetro digital permite medir con alta precisión los niveles de azúcar (Brix) en frutas, bebidas y soluciones agrícolas. Cuenta con pantalla digital, compensación automática de temperatura y diseño portátil para uso profesional en campo y laboratorio.",
+
+    "specifications": [
+
+      {
+        "name": "SKU",
+        "value": "ATAGO-DBX"
+      },
+
+      {
+        "name": "Rango Brix",
+        "value": "0 a 53%"
+      },
+
+      {
+        "name": "Precisión",
+        "value": "±0.2%"
+      },
+
+      {
+        "name": "Pantalla",
+        "value": "Digital LCD"
+      },
+
+      {
+        "name": "Compensación",
+        "value": "Automática"
+      }
+
+    ]
+  },
+
+  {
+    "id": 3,
+
+    "title": "Refractómetro digital de Brix",
+
+    "price": 249,
+
+    "image": "img/2312.webp",
+
+    "category": "sensores",
+
+    "description": "Medición digital precisa de grados Brix.",
+
+    "longDescription": "El refractómetro digital permite medir con alta precisión los niveles de azúcar (Brix) en frutas, bebidas y soluciones agrícolas. Cuenta con pantalla digital, compensación automática de temperatura y diseño portátil para uso profesional en campo y laboratorio.",
+
+    "specifications": [
+
+      {
+        "name": "SKU",
+        "value": "ATAGO-DBX"
+      },
+
+      {
+        "name": "Rango Brix",
+        "value": "0 a 53%"
+      },
+
+      {
+        "name": "Precisión",
+        "value": "±0.2%"
+      },
+
+      {
+        "name": "Pantalla",
+        "value": "Digital LCD"
+      },
+
+      {
+        "name": "Compensación",
+        "value": "Automática"
+      }
+
+    ]
+  },
+
+  {
+    "id": 4,
+
+    "title": "Medidor profesional de PH y CE",
+
+    "price": 270,
+
+    "image": "img/2312.webp",
+
+    "category": "sensores",
+
+    "description": "Medición digital precisa de grados Brix.",
+
+    "longDescription": "El refractómetro digital permite medir con alta precisión los niveles de azúcar (Brix) en frutas, bebidas y soluciones agrícolas. Cuenta con pantalla digital, compensación automática de temperatura y diseño portátil para uso profesional en campo y laboratorio.",
+
+    "specifications": [
+
+      {
+        "name": "SKU",
+        "value": "ATAGO-DBX"
+      },
+
+      {
+        "name": "Rango Brix",
+        "value": "0 a 53%"
+      },
+
+      {
+        "name": "Precisión",
+        "value": "±0.2%"
+      },
+
+      {
+        "name": "Pantalla",
+        "value": "Digital LCD"
+      },
+
+      {
+        "name": "Compensación",
+        "value": "Automática"
+      }
+
+    ]
+  }
+]

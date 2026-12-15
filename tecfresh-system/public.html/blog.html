@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Blog Tecfresh | Ciencia que inspira</title>
+    <meta name="description" content="Blog Tecfresh: conocimiento, tecnología, agricultura, alimentos, agua y laboratorio.">
+
+    <!-- TIPOGRAFÍA -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- ICONOS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS PRINCIPAL TECFRESH -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- CSS EXCLUSIVO BLOG -->
+    <link rel="stylesheet" href="blog.css">
+</head>
+
+<body class="blog-body">
+
+    <!-- TOPBAR TECFRESH -->
+    <div class="topbar">
+        <div class="topbar-right">
+
+            <div class="top-dropdown">
+                <span data-lang="deliverToPeru" class="top-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Entregar en Perú
+                </span>
+            </div>
+
+            <div class="top-dropdown">
+                <span class="top-item" id="currentLanguage">ES</span>
+                <div class="top-dropdown-content">
+                    <a href="#" onclick="changeLanguage('es');return false;">Español</a>
+                    <a href="#" onclick="changeLanguage('en');return false;">English</a>
+                </div>
+            </div>
+
+            <div class="top-dropdown">
+                <span class="top-item" id="currentCurrency">PEN</span>
+                <div class="top-dropdown-content">
+                    <a href="#" onclick="changeCurrency('PEN');return false;">Soles (PEN)</a>
+                    <a href="#" onclick="changeCurrency('USD');return false;">Dólares (USD)</a>
+                </div>
+            </div>
+
+            <a href="#" class="top-item"><i class="fa-solid fa-cart-shopping"></i> Carrito</a>
+            <a href="#" class="top-item">Iniciar sesión</a>
+            <a href="#" class="create-account">Crear cuenta</a>
+
+        </div>
+    </div>
+
+    <!-- CABECERA TECFRESH -->
+    <header class="header">
+
+        <div class="header-left">
+            <a href="index.html">
+                <img class="logo-img" src="img/logo.tecfresh.webp"
+                     alt="Tecfresh - Soluciones para la agroindustria">
+            </a>
+        </div>
+
+        <div class="header-search">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="search" placeholder="Buscar equipos, marcas, parámetros o aplicaciones...">
+                <button type="button">Buscar</button>
+            </div>
+        </div>
+
+        <div class="header-right">
+            <nav class="menu">
+                <a href="index.html">Inicio</a>
+                <a href="tienda.html">Tienda</a>
+                <a href="servicios.html">Servicios</a>
+                <a href="contacto.html">Contacto</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="blog.html" class="active" aria-current="page">Blog</a>
+                <a href="tecfreshnews.html">TecfreshNews</a>
+                <a href="documentos.html">Documentos</a>
+            </nav>
+        </div>
+
+    </header>
+
+
+
+    <main class="blog-page">
+
+        <!-- HERO BLOG -->
+        <section class="blog-hero">
+
+            <div class="blog-container">
+
+                <div class="blog-hero-grid">
+
+                    <div class="blog-hero-content">
+
+                        <div class="blog-kicker">
+                            <span></span>
+                            TECFRESH · CENTRO DE CONOCIMIENTO
+                        </div>
+
+                        <h1>
+                            Ciencia que inspira.<br>
+                            <strong>Precisión que transforma.</strong>
+                        </h1>
+
+                        <p class="blog-hero-description">
+                            Descubre nuevas perspectivas, tecnologías y conocimientos
+                            aplicados a la agricultura, la industria alimentaria,
+                            el agua y el laboratorio.
+                        </p>
+
+                        <a href="#contenidos" class="blog-button">
+                            Explorar publicaciones
+                            <i class="fa-solid fa-arrow-down"></i>
+                        </a>
+
+                        <div class="blog-areas">
+                            <div>
+                                <strong>AGRO</strong>
+                                <span>Agricultura de precisión</span>
+                            </div>
+
+                            <div>
+                                <strong>FOOD</strong>
+                                <span>Calidad alimentaria</span>
+                            </div>
+
+                            <div>
+                                <strong>LAB</strong>
+                                <span>Ciencia y análisis</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- ARTÍCULO DESTACADO -->
+                    <article class="blog-featured" id="featuredArticle">
+
+                        <a href="#" class="blog-featured-image" id="featuredLink">
+                            <img
+    src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1400&q=85"
+    alt="Agricultura y cultivo"
+    loading="eager"
+>
+                            <span class="blog-featured-label">ARTÍCULO DESTACADO</span>
+                            <span class="blog-featured-icon">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </a>
+
+                        <div class="blog-featured-content">
+                            <span class="blog-category" id="featuredCategory">AGRICULTURA</span>
+
+                            <h2 id="featuredTitle">
+                                Tecnología y precisión para una agricultura más eficiente
+                            </h2>
+
+                            <p id="featuredDescription">
+                                Descubre cómo la medición y el monitoreo permiten
+                                optimizar el manejo de los cultivos.
+                            </p>
+
+                            <a href="#" class="blog-read-link" id="featuredRead">
+                                Leer artículo <span>→</span>
+                            </a>
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <div class="blog-hero-footer">
+                    CONOCIMIENTO APLICADO A CADA MEDICIÓN
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CONTENIDOS -->
+        <section class="blog-content-section" id="contenidos">
+
+            <div class="blog-container">
+
+                <div class="blog-section-heading">
+
+                    <div>
+                        <span class="blog-section-label">EXPLORA POR ÁREA</span>
+                        <h2>Explora nuestros contenidos</h2>
+                    </div>
+
+                    <p>
+                        Información técnica y actualizada para profesionales
+                        que buscan precisión e innovación.
+                    </p>
+
+                </div>
+
+                <!-- FILTROS -->
+                <div class="blog-filters" id="blogFilters">
+
+                    <button class="blog-filter active" data-category="Todas">
+                        Todo el contenido
+                    </button>
+
+                    <button class="blog-filter" data-category="Agricultura">
+                        Agricultura
+                    </button>
+
+                    <button class="blog-filter" data-category="Alimentos">
+                        Alimentos
+                    </button>
+
+                    <button class="blog-filter" data-category="Agua y riego">
+                        Agua y riego
+                    </button>
+
+                    <button class="blog-filter" data-category="Laboratorio">
+                        Laboratorio
+                    </button>
+
+                    <button class="blog-filter" data-category="Tecnología">
+                        Tecnología
+                    </button>
+
+                </div>
+
+                <!-- BUSCADOR BLOG -->
+                <div class="blog-toolbar">
+
+                    <div>
+                        <span class="blog-section-label">IDEAS · TENDENCIAS · APLICACIONES</span>
+                        <h2>Conocimiento en movimiento.</h2>
+                    </div>
+
+                    <label class="blog-search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="search" id="blogSearch"
+                               placeholder="Buscar artículos..."
+                               aria-label="Buscar artículos">
+                    </label>
+
+                </div>
+
+                <!-- TARJETAS -->
+                <div class="blog-grid" id="blogGrid"></div>
+
+                <div class="blog-empty" id="blogEmpty" hidden>
+                    No encontramos artículos con esos criterios.
+                </div>
+
+                <div class="blog-load-more">
+                    <button id="blogLoadMore" class="blog-button-secondary">
+                        Ver más artículos <i class="fa-solid fa-arrow-down"></i>
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CTA -->
+        <section class="blog-cta">
+
+            <div class="blog-container blog-cta-inner">
+
+                <div>
+                    <span>TECFRESH · SOLUCIONES PARA LA AGROINDUSTRIA</span>
+                    <h2>La tecnología comienza con el conocimiento.</h2>
+                    <p>
+                        Encuentra instrumentos y soluciones para mejorar
+                        tus procesos de medición y análisis.
+                    </p>
+                </div>
+
+                <a href="tienda.html" class="blog-button blog-button-white">
+                    Explorar equipos <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="blog-footer">
+
+        <div class="blog-container blog-footer-inner">
+
+            <div>
+                <a href="index.html" class="blog-footer-logo">
+                    TECFRESH<span>BLOG</span>
+                </a>
+
+                <p>
+                    Ciencia, tecnología e innovación para la agroindustria.
+                </p>
+            </div>
+
+            <nav>
+                <a href="index.html">Tecfresh</a>
+                <a href="tecfreshnews.html">TecfreshNews</a>
+                <a href="tienda.html">Tienda</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+
+        </div>
+
+        <div class="blog-container blog-copyright">
+            © <span id="blogYear"></span> Tecfresh SAC. Todos los derechos reservados.
+        </div>
+
+    </footer>
+
+    <!-- MODAL ARTÍCULO -->
+    <dialog id="blogDialog" class="blog-dialog">
+
+        <button id="blogDialogClose" class="blog-dialog-close" aria-label="Cerrar">
+            ×
+        </button>
+
+        <img id="dialogArticleImage" src="" alt="">
+
+        <div class="blog-dialog-content">
+            <span id="dialogArticleCategory" class="blog-category"></span>
+            <time id="dialogArticleDate"></time>
+            <h2 id="dialogArticleTitle"></h2>
+            <p id="dialogArticleSummary"></p>
+            <div id="dialogArticleBody"></div>
+        </div>
+
+    </dialog>
+
+    <!-- JAVASCRIPT -->
+    <script src="blog.js"></script>
+
+</body>
+</html>

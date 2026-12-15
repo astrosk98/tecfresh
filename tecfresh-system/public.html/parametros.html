@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Productos por parámetro | Tecfresh</title>
+
+    <meta name="description" content="Encuentra equipos e instrumentos de medición por parámetro en Tecfresh.">
+
+    <!-- FUENTE CORPORATIVA -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- ESTILOS PRINCIPALES DEL HOME -->
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- ICONOS -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+    <!-- =====================================================
+         ESTILOS EXCLUSIVOS DE ESTA PÁGINA
+         LOS FILTROS Y PRODUCTOS HEREDAN styles.css
+    ====================================================== -->
+
+    <style>
+        /* =============================================
+           CONFIGURACIÓN GENERAL
+        ============================================= */
+
+        main.pagina-parametro {
+            display: block;
+            width: min(1400px, calc(100% - 48px));
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 32px 0 75px;
+            box-sizing: border-box;
+            font-family: var(--font-primary);
+        }
+
+        main.pagina-parametro,
+        main.pagina-parametro * {
+            box-sizing: border-box;
+        }
+
+
+        /* =============================================
+           VOLVER AL CATÁLOGO
+        ============================================= */
+
+        .pagina-parametro .volver-inicio,
+        .pagina-parametro .volver-inicio:link,
+        .pagina-parametro .volver-inicio:visited {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+
+            margin: 0 0 22px;
+            padding: 0;
+
+            background: transparent;
+            border: none;
+
+            color: #075db5 !important;
+
+            font-family: 'Montserrat', Arial, sans-serif;
+            font-size: 13px;
+            font-weight: 600;
+
+            text-decoration: none !important;
+
+            transition: color .2s ease;
+        }
+
+        .pagina-parametro .volver-inicio:hover {
+            color: #034987 !important;
+        }
+
+
+        /* =============================================
+           CABECERA DEL PARÁMETRO
+        ============================================= */
+
+        .parametro-heading {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+
+            width: 100%;
+
+            margin: 0 0 35px;
+            padding: 0;
+        }
+
+
+        /* IDENTIFICADOR TECFRESH */
+
+        .parametro-heading-label {
+            display: inline-flex;
+            align-items: center;
+
+            width: fit-content;
+
+            margin: 0 0 12px;
+            padding: 6px 11px;
+
+            color: #075db5;
+
+            background: #edf5ff;
+
+            border: 1px solid #dceafb;
+            border-radius: 5px;
+
+            font-size: 10px;
+            font-weight: 800;
+
+            letter-spacing: .6px;
+            line-height: 1.4;
+        }
+
+
+        /* TÍTULO */
+
+        .pagina-parametro #tituloParametro {
+            display: block;
+
+            width: 100%;
+
+            margin: 0 0 9px;
+            padding: 0;
+
+            color: #0b3158;
+
+            font-family: 'Montserrat', Arial, sans-serif;
+
+            font-size: 30px;
+            font-weight: 800;
+
+            line-height: 1.3;
+            letter-spacing: -.5px;
+        }
+
+
+        /* DESCRIPCIÓN */
+
+        .pagina-parametro #descripcionParametro {
+            display: block;
+
+            margin: 0;
+            padding: 0;
+
+            color: #718096;
+
+            font-family: 'Montserrat', Arial, sans-serif;
+
+            font-size: 13px;
+            font-weight: 400;
+
+            line-height: 1.7;
+        }
+
+
+        /* =============================================
+           DISTRIBUCIÓN FILTROS Y PRODUCTOS
+        ============================================= */
+
+        .pagina-parametro .shop-layout {
+            display: grid;
+            grid-template-columns: 260px minmax(0, 1fr);
+            align-items: start;
+            gap: 35px;
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+            top: 0;
+            transform: none;
+            overflow: visible;
+        }
+
+
+        /* SIDEBAR */
+
+        .pagina-parametro .filters {
+            width: 100%;
+            min-width: 0;
+            position: static;
+        }
+
+
+        /* RESULTADOS */
+
+        .pagina-parametro .products-content {
+            position: relative;
+            top: 0;
+            transform: none;
+            overflow: visible;
+        }
+
+
+        /* TÍTULO DE RESULTADOS */
+
+        .pagina-parametro .section-title {
+            display: flex;
+
+            align-items: center;
+            justify-content: space-between;
+
+            flex-wrap: wrap;
+
+            gap: 12px;
+
+            margin-bottom: 22px;
+        }
+
+        .pagina-parametro .section-title h2 {
+            margin: 0;
+
+            color: #0b3158;
+
+            font-family: 'Montserrat', Arial, sans-serif;
+
+            font-size: 21px;
+            font-weight: 800;
+        }
+
+        .pagina-parametro #productosGrid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 20px;
+            align-items: start;
+            width: 100%;
+            overflow: visible;
+        }
+
+        .pagina-parametro #productosGrid .product-card {
+            position: relative;
+            top: 0;
+            transform: none;
+            margin: 0;
+            width: 100%;
+            max-width: none;
+            height: auto;
+            min-height: 0;
+        }
+
+        .pagina-parametro #cantidadProductos {
+            color: #718096;
+
+            font-size: 12px;
+            font-weight: 600;
+
+            white-space: nowrap;
+        }
+
+
+        /* =============================================
+           TABLETS
+        ============================================= */
+
+        @media (max-width: 900px) {
+
+            main.pagina-parametro {
+                width: calc(100% - 36px);
+                padding-top: 27px;
+            }
+
+            .pagina-parametro .shop-layout {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 25px;
+            }
+
+            .pagina-parametro .filters {
+                position: static;
+                width: 100%;
+            }
+
+            .pagina-parametro .products-content {
+                width: 100%;
+            }
+
+            .pagina-parametro .section-title {
+                flex-wrap: wrap;
+            }
+
+        }
+
+
+        /* =============================================
+           CELULARES
+        ============================================= */
+
+        @media (max-width: 560px) {
+
+            main.pagina-parametro {
+                width: calc(100% - 28px);
+                padding-top: 22px;
+                padding-bottom: 50px;
+            }
+
+            .pagina-parametro .parametro-heading {
+                margin-bottom: 25px;
+            }
+
+            .pagina-parametro #tituloParametro {
+                font-size: 24px;
+                line-height: 1.35;
+            }
+
+            .parametro-heading-label {
+                font-size: 9px;
+            }
+
+            .pagina-parametro .section-title h2 {
+                font-size: 18px;
+            }
+
+        }
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         BARRA SUPERIOR
+    ====================================================== -->
+
+    <div class="topbar">
+
+        <div class="topbar-right">
+
+            <!-- UBICACIÓN -->
+
+            <div class="top-dropdown">
+
+                <span data-lang="deliverToPeru" class="top-item">
+                    Entregar en Perú
+                </span>
+
+                <div class="location-menu">
+
+                    <h3>Elige tu ubicación</h3>
+
+                    <p>
+                        Las opciones y tarifas de envío varían dependiendo de tu ubicación.
+                    </p>
+
+                    <button class="location-login" type="button">
+                        Iniciar sesión para agregar dirección
+                    </button>
+
+                    <div class="location-divider">
+                        <span>o</span>
+                    </div>
+
+                    <div class="country-select">
+
+                        <span class="flag">🇵🇪</span>
+
+                        <select>
+                            <option>Perú</option>
+                            <option>Chile</option>
+                            <option>USA</option>
+                        </select>
+
+                    </div>
+
+                    <input type="text" placeholder="Ingresa tu código postal">
+
+                    <button class="save-location" type="button">
+                        Guardar
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- IDIOMA -->
+
+            <div class="top-dropdown">
+
+                <span class="top-item" id="currentLanguage">
+                    ES
+                </span>
+
+                <div class="top-dropdown-content">
+
+                    <a href="#" onclick="changeLanguage('es'); return false;">
+                        Español
+                    </a>
+
+                    <a href="#" onclick="changeLanguage('en'); return false;">
+                        English
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- MONEDA -->
+
+            <div class="top-dropdown">
+
+                <span class="top-item" id="currentCurrency">
+                    PEN
+                </span>
+
+                <div class="top-dropdown-content">
+
+                    <a href="#" onclick="changeCurrency('PEN'); return false;">
+                        Soles (PEN)
+                    </a>
+
+                    <a href="#" onclick="changeCurrency('USD'); return false;">
+                        Dólares (USD)
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARRITO -->
+
+            <a href="#" data-lang="cart" class="top-item">
+                🛒 Carrito
+            </a>
+
+
+            <!-- INICIAR SESIÓN -->
+
+            <a href="#" class="top-item">
+                Iniciar sesión
+            </a>
+
+
+            <!-- CREAR CUENTA -->
+
+            <a href="#" class="create-account">
+                Crear cuenta
+            </a>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         HEADER PRINCIPAL
+    ====================================================== -->
+
+    <header class="header">
+
+
+        <!-- LOGO -->
+
+        <div class="header-left">
+
+            <a href="index.html">
+
+                <img class="logo-img" src="img/logo.tecfresh.webp" alt="Tecfresh - Soluciones para la agroindustria">
+
+            </a>
+
+        </div>
+
+
+
+        <!-- BUSCADOR -->
+
+        <div class="header-search">
+
+            <div class="search-box">
+
+                <i class="fas fa-search"></i>
+
+                <input type="text" id="searchInput" placeholder="Buscar equipos, marcas, parámetros o aplicaciones...">
+
+                <button type="button">
+                    Buscar
+                </button>
+
+            </div>
+
+
+            <!-- RESULTADOS DE BÚSQUEDA -->
+
+            <div id="searchDropdown" class="search-dropdown">
+
+                <div id="searchPreview" class="search-preview">
+                </div>
+
+                <div id="searchResults" class="search-results">
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- NAVEGACIÓN -->
+
+        <div class="header-right">
+
+            <nav class="menu">
+
+                <a href="index.html" data-lang="home">
+                    Inicio
+                </a>
+
+                <a href="tienda.html" data-lang="shop">
+                    Tienda
+                </a>
+
+                <a href="servicios.html" data-lang="services">
+                    Servicios
+                </a>
+
+                <a href="contacto.html" data-lang="contact">
+                    Contacto
+                </a>
+
+                <a href="nosotros.html" data-lang="nosotros">
+                    Nosotros
+                </a>
+
+                <a href="blog.html" data-lang="blog">
+                    Blog
+                </a>
+                <a href="tecfreshnews.html" data-lang="tecfreshnews">
+                    TecfreshNews
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+
+
+    <!-- =====================================================
+     BARRA AZUL DE CATEGORÍAS
+====================================================== -->
+
+    <div class="top-menu">
+
+        <!-- IZQUIERDA -->
+        <div class="top-menu-left">
+
+            <div class="mega-dropdown categories-dropdown">
+
+                <button data-lang="allCategories" class="menu-btn">
+                    Todas las categorías
+                </button>
+
+                <!-- MENU -->
+                <div class="mega-menu categories-menu">
+
+                    <div class="ecommerce-menu">
+
+                        <!-- SIDEBAR -->
+                        <div class="menu-sidebar">
+
+                            <div class="menu-item active" data-title="Parámetro" data-image="img/212.webp">
+                                Parámetro
+                                <span>›</span>
+                            </div>
+
+                            <div class="menu-item" data-title="Tipo"
+                                data-sub="Accesorios,Electrodos y Sensores,Equipos de laboratorio,Espectrofotómetros,Fotómetros,Instrumentos o Equipos de campo,Material de laboratorio,Medidores de bolsillo,Medidores de mesa o fijos,Medidores portátiles,Multiparamétricos,Reactivos,Repuestos,Soluciones buffer y otros,Test rápidos,Tituladores"
+                                data-image="img/HI98130.webp">
+                                Tipo
+                                <span>›</span>
+                            </div>
+
+                            <div class="menu-item" data-title="Uso"
+                                data-sub="Agua,Alimentos,Clima,Laboratorio,Planta,Suelo" data-image="img/2312.webp">
+                                Uso
+                                <span>›</span>
+                            </div>
+
+                            <div class="menu-item" data-title="Marca"
+                                data-sub="Hanna,Baxlo,Isolab,Atago,Hach,Lamotte,Meter Group,SpotOn,SE,Ritherm,Spectrum,Lutron,Kestrel,GoGo,Felix,Extech,HoBo,Irrometer,Horiba,Tecfresh,Whatman,Wagner,AMS,Control Company,Gastec"
+                                data-image="img/2312.webp">
+                                Marca
+                                <span>›</span>
+                            </div>
+
+                        </div>
+
+                        <!-- CONTENIDO -->
+                        <div class="menu-main">
+
+                            <span class="menu-badge">
+                                TECFRESH SOLUTIONS
+                            </span>
+
+                            <h2 id="menuTitle">
+                                Agricultura
+                            </h2>
+
+                            <div class="subcategories" id="subCategories">
+                            </div>
+
+                            <div class="featured-product">
+
+                                <img id="menuImage" src="img/212.webp" alt="Producto recomendado">
+
+                                <div>
+                                    <h3>Producto recomendado</h3>
+
+                                    <p>
+                                        Equipos profesionales para agricultura.
+                                    </p>
+
+                                    <button type="button">
+                                        Ver productos →
+                                    </button>
+                                </div>
+
+                            </div>
+
+                        </div>
+                        <!-- FIN menu-main -->
+
+                    </div>
+                    <!-- FIN ecommerce-menu -->
+
+                </div>
+                <!-- FIN mega-menu -->
+
+            </div>
+            <!-- FIN mega-dropdown -->
+
+        </div>
+        <!-- FIN top-menu-left -->
+
+    </div>
+    <!-- FIN top-menu -->
+
+
+    <!-- =====================================================
+         CONTENIDO PRINCIPAL
+    ====================================================== -->
+
+    <main class="pagina-parametro">
+
+
+        <!-- VOLVER AL CATÁLOGO -->
+
+        <a href="index.html" class="volver-inicio">
+
+            <i class="fas fa-arrow-left"></i>
+
+            Volver al catálogo
+
+        </a>
+
+
+
+        <!-- =================================================
+             CABECERA DEL PARÁMETRO
+        ================================================== -->
+
+        <div class="parametro-heading">
+
+
+            <div class="parametro-heading-label">
+                TECFRESH SOLUTIONS
+            </div>
+
+
+            <h1 id="tituloParametro">
+                Productos por parámetro
+            </h1>
+
+
+            <p id="descripcionParametro">
+                Equipos e instrumentos de medición.
+            </p>
+
+
+        </div>
+
+
+
+        <!-- =================================================
+             FILTROS Y RESULTADOS
+        ================================================== -->
+
+        <section class="shop-layout">
+
+
+            <!-- =============================================
+                 PANEL DE FILTROS
+                 MISMAS CLASES DEL HOME
+            ============================================== -->
+
+            <aside class="filters">
+
+
+                <h3 class="filters-title">
+
+                    <i class="fa-solid fa-sliders"></i>
+
+                    Filtros
+
+                </h3>
+
+
+
+                <!-- FILTRO MARCA -->
+
+                <div class="filter-group">
+
+                    <button class="filter-toggle" type="button" aria-expanded="false">
+
+                        <span id="marcaTitulo">
+                            Todas las marcas
+                        </span>
+
+                        <i class="fas fa-chevron-down"></i>
+
+                    </button>
+
+
+                    <div class="filter-dropdown" id="marcaFiltro">
+                    </div>
+
+                </div>
+
+
+
+                <!-- FILTRO TIPO -->
+
+                <div class="filter-group">
+
+                    <button class="filter-toggle" type="button" aria-expanded="false">
+
+                        <span id="tipoTitulo">
+                            Todos los tipos
+                        </span>
+
+                        <i class="fas fa-chevron-down"></i>
+
+                    </button>
+
+
+                    <div class="filter-dropdown" id="tipoFiltro">
+                    </div>
+
+                </div>
+
+
+
+                <!-- FILTRO USO -->
+
+                <div class="filter-group">
+
+                    <button class="filter-toggle" type="button" aria-expanded="false">
+
+                        <span id="usoTitulo">
+                            Todos los usos
+                        </span>
+
+                        <i class="fas fa-chevron-down"></i>
+
+                    </button>
+
+
+                    <div class="filter-dropdown" id="usoFiltro">
+                    </div>
+
+                </div>
+
+
+
+                <!-- APLICAR FILTROS -->
+
+                <button type="button" class="btn-filtrar" onclick="aplicarFiltrosTienda()">
+                    Aplicar filtros
+                </button>
+
+                <button type="button" class="btn-limpiar" onclick="limpiarFiltrosTienda()">
+                    Limpiar todo
+                </button>
+
+
+            </aside>
+
+
+
+            <!-- =============================================
+                 RESULTADOS DE PRODUCTOS
+            ============================================== -->
+
+            <section class="products-content">
+
+
+                <!-- TÍTULO Y CANTIDAD -->
+
+                <div class="section-title">
+
+                    <h2 id="subtituloProductos">
+                        Productos por parámetro
+                    </h2>
+
+                    <span id="cantidadProductos">
+                        Cargando...
+                    </span>
+
+                </div>
+
+
+
+                <!-- CUADRÍCULA ORIGINAL DEL HOME -->
+
+                <div id="productosGrid" class="products-grid" aria-live="polite">
+
+                    <div class="loading-products">
+
+                        <i class="fas fa-spinner fa-spin"></i>
+
+                        Cargando productos...
+
+                    </div>
+
+                </div>
+
+
+            </section>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =====================================================
+         SCRIPTS
+    ====================================================== -->
+
+    <!-- SUPABASE -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase.js"></script>
+
+    <!-- JAVASCRIPT PRINCIPAL DEL HOME -->
+    <script src="main.js"></script>
+
+    <!-- PRODUCTOS -->
+    <script src="productosweb.js"></script>
+
+    <!-- PARÁMETROS -->
+    <script src="parametros.js"></script>
+
+
+</body>
+
+</html>

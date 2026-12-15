@@ -1,0 +1,577 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Documentación técnica | Tecfresh</title>
+
+    <!-- CSS GENERAL DEL SITIO -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- CSS EXCLUSIVO DE DOCUMENTOS -->
+    <link rel="stylesheet" href="documentos.css">
+
+    <!-- ICONOS -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- TOPBAR TECFRESH -->
+    <div class="topbar">
+        <div class="topbar-right">
+
+            <div class="top-dropdown">
+                <span data-lang="deliverToPeru" class="top-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Entregar en Perú
+                </span>
+            </div>
+
+            <div class="top-dropdown">
+                <span class="top-item" id="currentLanguage">ES</span>
+                <div class="top-dropdown-content">
+                    <a href="#" onclick="changeLanguage('es');return false;">Español</a>
+                    <a href="#" onclick="changeLanguage('en');return false;">English</a>
+                </div>
+            </div>
+
+            <div class="top-dropdown">
+                <span class="top-item" id="currentCurrency">PEN</span>
+                <div class="top-dropdown-content">
+                    <a href="#" onclick="changeCurrency('PEN');return false;">Soles (PEN)</a>
+                    <a href="#" onclick="changeCurrency('USD');return false;">Dólares (USD)</a>
+                </div>
+            </div>
+
+            <a href="#" class="top-item"><i class="fa-solid fa-cart-shopping"></i> Carrito</a>
+            <a href="#" class="top-item">Iniciar sesión</a>
+            <a href="#" class="create-account">Crear cuenta</a>
+
+        </div>
+    </div>
+
+  <!-- CABECERA -->
+  <header class="header">
+
+  <!-- LOGO -->
+  <div class="header-left">
+    <a href="index.html">
+      <img
+        class="logo-img"
+        src="img/logo.tecfresh.webp"
+        alt="TECFRESH - Soluciones para la agroindustria"
+      >
+    </a>
+  </div>
+
+  <!-- BUSCADOR -->
+  <div class="header-search">
+
+    <div class="search-box">
+      <i class="fas fa-search"></i>
+
+      <input
+  id="searchNews"
+  type="search"
+  placeholder="Buscar noticias..."
+  aria-label="Buscar noticias"
+>
+
+      <button type="button">Buscar</button>
+    </div>
+
+    <div id="searchDropdown" class="search-dropdown">
+      <div id="searchPreview" class="search-preview"></div>
+      <div id="searchResults" class="search-results"></div>
+    </div>
+
+  </div>
+
+  <!-- MENÚ PRINCIPAL -->
+  <div class="header-right">
+
+    <nav class="menu">
+      <a href="index.html">Inicio</a>
+      <a href="tienda.html">Tienda</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="blog.html">Blog</a>
+      <a href="tecfreshnews.html" aria-current="page">TecfreshNews</a>
+      <a href="documentos.html" data-lang="documents">Documentos</a>
+    </nav>
+
+  </div>
+
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="tecfreshnews.css">
+</header>
+
+  <main class="tn-page">
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="docs-hero">
+
+    <div class="docs-hero-container">
+
+        <div class="docs-hero-content">
+
+            <span class="docs-eyebrow">
+                TECFRESH · CENTRO DOCUMENTAL
+            </span>
+
+            <h1>
+                Información técnica.
+                <span>Conocimiento que respalda.</span>
+            </h1>
+
+            <p>
+                Accede a manuales, catálogos, fichas técnicas,
+                certificados y documentación especializada
+                de nuestros equipos.
+            </p>
+
+            <a href="#docs-library"
+               class="docs-hero-button">
+
+                Explorar documentos
+                <i class="fa-solid fa-arrow-down"></i>
+
+            </a>
+
+            <div class="docs-hero-features">
+
+                <div>
+                    <strong>MANUALES</strong>
+                    <span>Uso y configuración</span>
+                </div>
+
+                <div>
+                    <strong>CATÁLOGOS</strong>
+                    <span>Productos y soluciones</span>
+                </div>
+
+                <div>
+                    <strong>CERTIFICADOS</strong>
+                    <span>Documentación técnica</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="docs-hero-panel">
+
+            <div class="docs-panel-icon">
+                <i class="fa-solid fa-folder-open"></i>
+            </div>
+
+            <span class="docs-panel-eyebrow">
+                TECFRESH DOCUMENT CENTER
+            </span>
+
+            <h2>Biblioteca técnica</h2>
+
+            <p>
+                Toda la documentación para consultar,
+                utilizar y respaldar tus equipos.
+            </p>
+
+            <div class="docs-panel-icons">
+
+                <span><i class="fa-solid fa-file-pdf"></i></span>
+                <span><i class="fa-solid fa-book"></i></span>
+                <span><i class="fa-solid fa-certificate"></i></span>
+                <span><i class="fa-solid fa-video"></i></span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="docs-hero-bottom">
+
+        DOCUMENTACIÓN TÉCNICA PARA AGRICULTURA
+        E INDUSTRIA ALIMENTARIA
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     BIBLIOTECA
+===================================================== -->
+
+<main class="docs-main" id="docs-library">
+
+
+    <section class="docs-library-section">
+
+        <div class="docs-section-heading">
+
+            <div>
+
+                <span class="docs-section-eyebrow">
+                    CENTRO DE DOCUMENTACIÓN
+                </span>
+
+                <h2>Explora nuestra biblioteca</h2>
+
+            </div>
+
+            <p>
+                Encuentra la información que necesitas
+                para tus equipos y aplicaciones.
+            </p>
+
+        </div>
+
+
+        <!-- BUSCADOR -->
+
+        <div class="docs-search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input type="search"
+                   id="docsSearch"
+                   placeholder="Buscar por producto, marca o documento...">
+
+            <button id="docsSearchBtn">
+                Buscar
+            </button>
+
+        </div>
+
+
+        <!-- FILTROS -->
+
+        <div class="docs-filter-area">
+
+            <div class="docs-filter-buttons" id="docsFilters">
+
+                <button class="active"
+                        data-filter="todos">
+                    Todos
+                </button>
+
+                <button data-filter="manuales">
+                    Manuales
+                </button>
+
+                <button data-filter="catalogos">
+                    Catálogos
+                </button>
+
+                <button data-filter="fichas">
+                    Fichas técnicas
+                </button>
+
+                <button data-filter="certificados">
+                    Certificados
+                </button>
+
+                <button data-filter="guias">
+                    Guías de usuario
+                </button>
+
+                <button data-filter="homologaciones">
+                    Homologaciones
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- CONTADOR -->
+
+        <div class="docs-toolbar">
+
+            <span id="docsCounter">
+                6 categorías
+            </span>
+
+            <span class="docs-toolbar-label">
+                DOCUMENTACIÓN TECFRESH
+            </span>
+
+        </div>
+
+
+        <!-- TARJETAS -->
+
+        <div class="docs-card-grid">
+
+
+            <!-- MANUALES -->
+
+            <article class="docs-card"
+                     data-category="manuales"
+                     data-search="manuales instrucciones funcionamiento instalación configuración">
+
+                <div class="docs-card-icon icon-red">
+                    <i class="fa-solid fa-file-pdf"></i>
+                </div>
+
+                <span class="docs-card-label">
+                    DOCUMENTACIÓN
+                </span>
+
+                <h3>Manuales</h3>
+
+                <p>
+                    Instrucciones de funcionamiento,
+                    instalación y configuración
+                    de nuestros equipos.
+                </p>
+
+                <a href="biblioteca.html?categoria=manuales"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="docs-card-link">
+
+                    Abrir biblioteca
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </article>
+
+
+            <!-- CATÁLOGOS -->
+
+            <article class="docs-card"
+                     data-category="catalogos"
+                     data-search="catálogos productos marcas instrumentos soluciones">
+
+                <div class="docs-card-icon icon-blue">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+
+                <span class="docs-card-label">
+                    PRODUCTOS
+                </span>
+
+                <h3>Catálogos</h3>
+
+                <p>
+                    Catálogos de marcas,
+                    instrumentos y soluciones.
+                </p>
+
+                <a href="biblioteca.html?categoria=catalogos"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="docs-card-link">
+
+                    Abrir biblioteca
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </article>
+
+
+            <!-- FICHAS -->
+
+            <article class="docs-card"
+                     data-category="fichas"
+                     data-search="fichas técnicas características especificaciones rangos medición">
+
+                <div class="docs-card-icon icon-green">
+                    <i class="fa-solid fa-file-lines"></i>
+                </div>
+
+                <span class="docs-card-label">
+                    ESPECIFICACIONES
+                </span>
+
+                <h3>Fichas técnicas</h3>
+
+                <p>
+                    Características, especificaciones
+                    y rangos de medición.
+                </p>
+
+                <a href="biblioteca.html?categoria=fichas"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="docs-card-link">
+
+                    Abrir biblioteca
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </article>
+
+
+            <!-- CERTIFICADOS -->
+
+            <article class="docs-card"
+                     data-category="certificados"
+                     data-search="certificados calibración trazabilidad respaldo">
+
+                <div class="docs-card-icon icon-orange">
+                    <i class="fa-solid fa-certificate"></i>
+                </div>
+
+                <span class="docs-card-label">
+                    TRAZABILIDAD
+                </span>
+
+                <h3>Certificados</h3>
+
+                <p>
+                    Certificados de calibración
+                    y documentación de respaldo.
+                </p>
+
+                <a href="biblioteca.html?categoria=certificados"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="docs-card-link">
+
+                    Abrir biblioteca
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </article>
+
+
+            <!-- GUÍAS -->
+
+            <article class="docs-card"
+                     data-category="guias"
+                     data-search="guías usuario instrucciones prácticas configuración">
+
+                <div class="docs-card-icon icon-purple">
+                    <i class="fa-solid fa-book"></i>
+                </div>
+
+                <span class="docs-card-label">
+                    CONFIGURACIÓN
+                </span>
+
+                <h3>Guías de usuario</h3>
+
+                <p>
+                    Guías prácticas para utilizar
+                    y configurar instrumentos.
+                </p>
+
+                <a href="biblioteca.html?categoria=guias"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="docs-card-link">
+
+                    Abrir biblioteca
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </article>
+
+
+            <!-- HOMOLOGACIONES -->
+
+            <article class="docs-card"
+                     data-category="homologaciones"
+                     data-search="homologaciones aprobación autorización documentación">
+
+                <div class="docs-card-icon icon-cyan">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+
+                <span class="docs-card-label">
+                    DOCUMENTACIÓN
+                </span>
+
+                <h3>Homologaciones</h3>
+
+                <p>
+                    Documentos de homologación
+                    y aprobaciones técnicas.
+                </p>
+
+                <a href="biblioteca.html?categoria=homologaciones"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="docs-card-link">
+
+                    Abrir biblioteca
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </article>
+
+
+        </div>
+
+
+        <!-- MENSAJE VACÍO -->
+
+        <div class="docs-empty" id="docsEmpty">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <h3>No encontramos resultados</h3>
+
+            <p>
+                Intenta buscar con otro término
+                o selecciona otra categoría.
+            </p>
+
+        </div>
+
+
+    </section>
+
+</main>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="docs-footer">
+
+    <div class="docs-footer-inner">
+
+        <p>
+            TECFRESH SAC
+        </p>
+
+        <span>
+            Soluciones para la agroindustria
+            y la industria alimentaria.
+        </span>
+
+    </div>
+
+</footer>
+
+
+<script src="documentos.js"></script>
+
+</body>
+</html>

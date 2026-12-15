@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nosotros | Tecfresh SAC</title>
+
+    <meta name="description"
+        content="Conoce a Tecfresh, nuestro equipo, organización y compromiso con la agroindustria.">
+
+    <link rel="icon" href="img/logo.tecfresh.webp">
+
+    <!-- Estilos generales de la web -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Estilos exclusivos de Nosotros -->
+    <link rel="stylesheet" href="nosotros.css">
+
+    <!-- Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Tipografía -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="pagina-nosotros">
+
+    <!-- =====================================
+         CABECERA CORPORATIVA
+    ====================================== -->
+
+  <!-- TOPBAR TECFRESH -->
+    <div class="topbar">
+        <div class="topbar-right">
+
+            <div class="top-dropdown">
+                <span data-lang="deliverToPeru" class="top-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Entregar en Perú
+                </span>
+            </div>
+
+            <div class="top-dropdown">
+                <span class="top-item" id="currentLanguage">ES</span>
+                <div class="top-dropdown-content">
+                    <a href="#" onclick="changeLanguage('es');return false;">Español</a>
+                    <a href="#" onclick="changeLanguage('en');return false;">English</a>
+                </div>
+            </div>
+
+            <div class="top-dropdown">
+                <span class="top-item" id="currentCurrency">PEN</span>
+                <div class="top-dropdown-content">
+                    <a href="#" onclick="changeCurrency('PEN');return false;">Soles (PEN)</a>
+                    <a href="#" onclick="changeCurrency('USD');return false;">Dólares (USD)</a>
+                </div>
+            </div>
+
+            <a href="#" class="top-item"><i class="fa-solid fa-cart-shopping"></i> Carrito</a>
+            <a href="#" class="top-item">Iniciar sesión</a>
+            <a href="#" class="create-account">Crear cuenta</a>
+
+        </div>
+    </div>
+
+    <!-- CABECERA ORIGINAL DE TECFRESH -->
+    <!-- ======================================================
+     HEADER
+====================================================== -->
+
+    <header class="header">
+
+        <div class="header-left">
+            <img class="logo-img" src="img/logo.tecfresh.webp">
+        </div>
+
+        <div class="header-search">
+            <div class="search-box">
+                <i class="fas fa-search"></i><input type="text" id="searchInput"
+                    placeholder="Buscar equipos, marcas, parámetros o aplicaciones...">
+
+                <button>Buscar</button>
+            </div>
+
+            <div id="searchDropdown" class="search-dropdown">
+
+                <div id="searchPreview" class="search-preview">
+                </div>
+
+                <div id="searchResults" class="search-results">
+                </div>
+
+            </div>
+
+        </div>
+        <div class="header-right">
+
+            <nav class="menu">
+                <a href="index.html" data-lang="home">Inicio</a>
+                <a href="tienda.html" data-lang="shop">Tienda</a>
+                <a href="servicios.html" data-lang="services">Servicios</a>
+                <a href="contacto.html" data-lang="contact">Contacto</a>
+                <a href="nosotros.html" data-lang="about">Nosotros</a>
+                <a href="blog.html" data-lang="blog">Blog</a>
+                <a href="Tecfreshnews.html" data-lang="Tecfreshnews">TecfreshNews</a>
+                <a href="documentos.html" data-lang="documents">Documentos</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- =====================================
+             HERO INSTITUCIONAL
+        ====================================== -->
+
+    <section class="nos-hero">
+
+        <div class="nos-hero-grid">
+
+            <div class="nos-hero-content">
+
+                <div class="nos-eyebrow">
+                    <span></span>
+                    CONOCE TECFRESH
+                </div>
+
+                <h1>
+                    Tecnología y precisión
+                    <span>al servicio de la agroindustria.</span>
+                </h1>
+
+                <p>
+                    Somos Tecfresh SAC, una empresa orientada a la
+                    comercialización y distribución por mayor y menor
+                    de instrumentos y equipos de medición
+                    para la agricultura, la industria alimentaria y
+                    laboratorio.
+                </p>
+
+                <p>
+                    Trabajamos para acercar soluciones de medición que
+                    contribuyan a mejorar el control, la calidad y la
+                    toma de decisiones en cada operación.
+                </p>
+
+                <div class="nos-hero-buttons">
+                    <a href="#equipo" class="nos-btn-primary">
+                        Conoce a nuestro equipo
+                        <i class="fa-solid fa-arrow-down"></i>
+                    </a>
+
+                    <a href="contacto.html" class="nos-btn-outline">
+                        Contactar con Tecfresh
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="nos-hero-visual">
+
+                <div class="nos-visual-card">
+                    <div class="nos-visual-icon">
+                        <i class="fa-solid fa-microscope"></i>
+                    </div>
+
+                    <span class="nos-visual-label">
+                        NUESTRO ENFOQUE
+                    </span>
+
+                    <h2>Medición precisa.<br>Decisiones confiables.</h2>
+
+                    <div class="nos-visual-divider"></div>
+
+                    <div class="nos-visual-feature">
+                        <i class="fa-solid fa-check"></i>
+                        <span>Soluciones para la agroindustria</span>
+                    </div>
+
+                    <div class="nos-visual-feature">
+                        <i class="fa-solid fa-check"></i>
+                        <span>Instrumentación especializada</span>
+                    </div>
+
+                    <div class="nos-visual-feature">
+                        <i class="fa-solid fa-check"></i>
+                        <span>Orientación técnica</span>
+                    </div>
+                </div>
+
+                <div class="nos-visual-decoration"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+             FRANJA DE IDENTIDAD
+        ====================================== -->
+
+    <section class="nos-identity">
+
+        <div class="nos-identity-item">
+            <span class="nos-identity-number">01</span>
+            <div>
+                <h3>Precisión</h3>
+                <p>Información para medir mejor.</p>
+            </div>
+        </div>
+
+        <div class="nos-identity-item">
+            <span class="nos-identity-number">02</span>
+            <div>
+                <h3>Tecnología</h3>
+                <p>Instrumentación especializada.</p>
+            </div>
+        </div>
+
+        <div class="nos-identity-item">
+            <span class="nos-identity-number">03</span>
+            <div>
+                <h3>Compromiso</h3>
+                <p>Atención a las necesidades del cliente.</p>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+             PRESENTACIÓN DE LA EMPRESA
+        ====================================== -->
+
+    <section class="nos-about section-nos">
+
+        <div class="nos-section-heading">
+            <div>
+                <span class="nos-section-kicker">QUIÉNES SOMOS</span>
+
+                <h2>
+                    Conocimiento técnico
+                    <span>para cada desafío.</span>
+                </h2>
+            </div>
+
+            <p>
+                Acompañamos a empresas y profesionales que requieren
+                instrumentos de medición para controlar sus procesos,
+                evaluar resultados y trabajar con mayor precisión.
+            </p>
+        </div>
+
+        <div class="nos-about-grid">
+
+            <article class="nos-about-card">
+                <div class="nos-about-icon">
+                    <i class="fa-solid fa-bullseye"></i>
+                </div>
+
+                <span class="nos-card-kicker">NUESTRO PROPÓSITO</span>
+
+                <h3>Misión</h3>
+
+                <p>
+                    Facilitar el acceso a instrumentos y soluciones de
+                    medición para la agricultura, la industria alimentaria
+                    y laboratorio, brindando orientación y atención
+                    enfocadas en las necesidades de cada cliente.
+                </p>
+            </article>
+
+            <article class="nos-about-card nos-about-card-featured">
+                <div class="nos-about-icon">
+                    <i class="fa-solid fa-eye"></i>
+                </div>
+
+                <span class="nos-card-kicker">HACIA DÓNDE VAMOS</span>
+
+                <h3>Visión</h3>
+
+                <p>
+                    Ser una empresa referente en soluciones de medición
+                    para la agroindustria y los sectores relacionados,
+                    reconocida por su especialización, confiabilidad y
+                    compromiso con sus clientes.
+                </p>
+            </article>
+
+            <article class="nos-about-card">
+                <div class="nos-about-icon">
+                    <i class="fa-solid fa-handshake"></i>
+                </div>
+
+                <span class="nos-card-kicker">NUESTRO COMPROMISO</span>
+
+                <h3>Valores</h3>
+
+                <ul class="nos-values-list">
+                    <li><i class="fa-solid fa-check"></i> Responsabilidad</li>
+                    <li><i class="fa-solid fa-check"></i> Honestidad</li>
+                    <li><i class="fa-solid fa-check"></i> Orientación al cliente</li>
+                    <li><i class="fa-solid fa-check"></i> Mejora continua</li>
+                </ul>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+             ORGANIGRAMA DE 11 INTEGRANTES
+        ====================================== -->
+
+    <section class="nos-team-section" id="equipo">
+
+        <div class="nos-team-container">
+
+            <div class="nos-team-heading">
+
+                <span class="nos-section-kicker">NUESTRO CAPITAL HUMANO</span>
+
+                <h2>
+                    Un equipo,
+                    <span>un mismo objetivo.</span>
+                </h2>
+
+                <p>
+                    Conoce la estructura organizacional y las principales
+                    responsabilidades de las personas que integran Tecfresh.
+                </p>
+
+            </div>
+
+
+            <!--
+                  PLANTILLA EDITABLE:
+                  Los cargos son ejemplos de organización.
+                  Sustituir por los cargos reales de Tecfresh.
+                -->
+
+            <div class="nos-org-chart">
+
+                <!-- NIVEL 1: GERENCIA -->
+
+                <div class="nos-org-level">
+                    <span class="nos-level-label">GERENCIA</span>
+
+                    <article class="nos-person nos-person-director">
+
+                        <div class="nos-person-avatar nos-person-foto">
+                            <img src="img/GERMAN.jpg" alt="Integrante 01 - Gerencia General">
+                        </div>
+
+                        <div class="nos-person-info">
+                            <span class="nos-person-level">GERENCIA GENERAL</span>
+                            <h3>Germán Soldevilla</h3>
+                            <p>Dirección y estrategia empresarial</p>
+
+
+                            <div class="nos-contact-details">
+
+                                <a href="tel:+51999999999" class="nos-contact-item">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <span>+51 989 837 713</span>
+                                </a>
+
+                                <a href="mailto:GermánSoldevilla@tecfresh.com" class="nos-contact-item">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <span>GermánSoldevilla@tecfresh.com</span>
+                                </a>
+
+                                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"
+                                    class="nos-contact-item">
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                    <span>Germán Soldevilla Torres </span>
+                                </a>
+
+                            </div>
+
+
+                    </article>
+                </div>
+
+
+                <div class="nos-org-connector">
+                    <span></span>
+                </div>
+
+
+                <!-- NIVEL 2: RESPONSABLES DE ÁREA -->
+
+                <div class="nos-org-level">
+
+                    <span class="nos-level-label">
+                        RESPONSABLES DE ÁREA
+                    </span>
+
+                    <div class="nos-people-grid nos-people-grid-4">
+
+
+                        <article class="nos-person">
+
+                            <div class="nos-person-avatar">
+                                <img src="img/SONIA.jpg" alt="Fotografía del Integrante 02" loading="lazy">
+                            </div>
+
+                            <div class="nos-person-info">
+                                <span class="nos-person-level">FINANZAS</span>
+
+                                <h3>Sonia Higa</h3>
+
+                                <p>Crédito y Finanzas</p>
+
+
+
+                                <div class="nos-contact-details">
+
+                                    <a href="tel:+51999999999" class="nos-contact-item">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <span>+51 999 930 282</span>
+                                    </a>
+
+                                    <a href="mailto:SoniaHiga@tecfresh.com" class="nos-contact-item">
+                                        <i class="fa-solid fa-envelope"></i>
+                                        <span>SoniaHiga@tecfresh.com</span>
+                                    </a>
+
+                                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"
+                                        class="nos-contact-item">
+                                        <i class="fa-brands fa-linkedin-in"></i>
+                                        <span>Sonia Higa </span>
+                                    </a>
+
+                                </div>
+                        </article>
+
+
+
+                        <article class="nos-person">
+                            <div class="nos-person-avatar">
+                                <img src="img/KARINA.jpg" alt="Fotografía del Integrante 04" loading="lazy">
+                            </div>
+
+                            <div class="nos-person-info">
+                                <span class="nos-person-level">LOGÍSTICA</span>
+                                <h3>Karina Higa</h3>
+                                <p>Gerencia de Logística</p>
+
+                                <div class="nos-contact-details">
+
+                                    <a href="tel:+51999999999" class="nos-contact-item">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <span>+51 967 730 485</span>
+                                    </a>
+                                    <a href="tel:+51999999999" class="nos-contact-item">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <span>+51 974 395 715</span>
+                                    </a>
+                                    <a href="mailto:KarinaHiga@tecfresh.com" class="nos-contact-item">
+                                        <i class="fa-solid fa-envelope"></i>
+                                        <span>KarinaHiga@tecfresh.com</span>
+                                    </a>
+
+                                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"
+                                        class="nos-contact-item">
+                                        <i class="fa-brands fa-linkedin-in"></i>
+                                        <span>Sonia Higa </span>
+                                    </a>
+
+                                </div>
+                        </article>
+
+
+
+                        <article class="nos-person">
+                            <div class="nos-person-avatar">
+                                <img src="img/ANIBAL.jpg" alt="Fotografía del Integrante 05" loading="lazy">
+                            </div>
+
+                            <div class="nos-person-info">
+                                <span class="nos-person-level">VENTAS</span>
+                                <h3>Anibal Estrada</h3>
+                                <p>Ejecutivo de Ventas</p>
+
+                                <div class="nos-contact-details">
+
+                                    <a href="tel:+51999999999" class="nos-contact-item">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <span>+51 974 395 715</span>
+                                    </a>
+                                    <a href="tel:+51999999999" class="nos-contact-item">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <span>
+                                            (01) 370 5481 – Anexo 1001</span>
+                                    </a>
+                                    <a href="mailto:Ventas@tecfresh.com" class="nos-contact-item">
+                                        <i class="fa-solid fa-envelope"></i>
+                                        <span>Ventas@tecfresh.com</span>
+                                    </a>
+
+                                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"
+                                        class="nos-contact-item">
+                                        <i class="fa-brands fa-linkedin-in"></i>
+                                        <span>Anibal Estrada </span>
+                                    </a>
+
+                                </div>
+                        </article>
+
+
+                        <article class="nos-person">
+                            <div class="nos-person-avatar">
+                                <img src="img/DANIELA.jpg" alt="Fotografía del Integrante 06" loading="lazy">
+                            </div>
+
+                            <div class="nos-person-info">
+                                <span class="nos-person-level">VENTAS</span>
+                                <h3>Daniela Jiménez</h3>
+                                <p>Ejecutiva de Ventas</p>
+
+                                <div class="nos-contact-details">
+
+                                    <a href="tel:+51999999999" class="nos-contact-item">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <span>+51 997 334 970</span>
+                                    </a>
+
+                                    <a href="tel:+51999999999" class="nos-contact-item">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <span>(01) 370 5481 – Anexo 1001</span>
+                                    </a>
+                                    <a href="mailto:Ventas1@tecfresh.com" class="nos-contact-item">
+                                        <i class="fa-solid fa-envelope"></i>
+                                        <span>Ventas1@tecfresh.com</span>
+                                    </a>
+
+                                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"
+                                        class="nos-contact-item">
+                                        <i class="fa-brands fa-linkedin-in"></i>
+                                        <span>Daniela Jiménez</span>
+                                    </a>
+
+                                </div>
+                        </article>
+
+                    </div>
+                </div>
+
+
+                <div class="nos-org-connector">
+                    <span></span>
+                </div>
+
+
+                <!-- NIVEL 3: EQUIPO DE EJECUCIÓN -->
+
+                <div class="nos-org-level">
+
+                    <span class="nos-level-label">
+                        EQUIPO DE EJECUCIÓN Y SOPORTE
+                    </span>
+
+                    <div class="nos-people-grid nos-people-grid-3">
+
+                        <article class="nos-person">
+                            <div class="nos-person-avatar">
+                                <img src="img/SAMYRA.jpg" alt="Fotografía del Integrante 06" loading="lazy">
+                            </div>
+
+                            <div class="nos-person-info">
+                                <span class="nos-person-level">LOGÍSTICA</span>
+                                <h3>Samyra Méndez</h3>
+                                <p>Asistente de Logística</p>
+                                <div class="nos-contact-details">
+
+                                    <a href="tel:+51999999999" class="nos-contact-item">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <span>+51 993 810 397</span>
+                                    </a>
+
+                                    <a href="tel:+51999999999" class="nos-contact-item">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <span>(01) 370 5481 – Anexo 1007</span>
+                                    </a>
+
+                                    <a href="mailto:Logistica@tecfresh.com" class="nos-contact-item">
+                                        <i class="fa-solid fa-envelope"></i>
+                                        <span>Logistica@tecfresh.com</span>
+                                    </a>
+
+                                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"
+                                        class="nos-contact-item">
+                                        <i class="fa-brands fa-linkedin-in"></i>
+                                        <span>Samyra Méndez</span>
+                                    </a>
+
+                                </div>
+                        </article>
+
+
+                        <article class="nos-person">
+                            <div class="nos-person-avatar">
+                                <img src="img/FERNANDA.jpg" alt="Fotografía del Integrante 06" loading="lazy">
+                            </div>
+
+                            <div class="nos-person-info">
+                                <span class="nos-person-level">LOGÍSTICA</span>
+                                <h3>Fernanda Aguilar</h3>
+                                <p>Asistente de Logística</p>
+                                <div class="nos-contact-details">
+
+                                    <a href="tel:+51999999999" class="nos-contact-item">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <span>+51 997 334 970</span>
+                                    </a>
+
+                                    <a href="tel:+51999999999" class="nos-contact-item">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <span>(01) 370 5481 – Anexo 1007</span>
+                                    </a>
+
+                                    <a href="mailto:Logistica@tecfresh.com" class="nos-contact-item">
+                                        <i class="fa-solid fa-envelope"></i>
+                                        <span>Logistica3@tecfresh.com</span>
+                                    </a>
+
+                                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"
+                                        class="nos-contact-item">
+                                        <i class="fa-brands fa-linkedin-in"></i>
+                                        <span>Fernanda Aguilar</span>
+                                    </a>
+                                </div>
+                        </article>
+
+
+
+                        <article class="nos-person">
+                            <div class="nos-person-avatar">
+                                <img src="img/AMADO.jpg" alt="Fotografía del Integrante 07" loading="lazy">
+                            </div>
+
+                            <div class="nos-person-info">
+                                <span class="nos-person-level">LOGÍSTICA</span>
+                                <h3>Amado Zamudio</h3>
+                                <p>Asistente de Logística</p>
+                                <div class="nos-contact-details">
+
+                                    <a href="tel:+51999999999" class="nos-contact-item">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <span>+51 997 334 970</span>
+                                    </a>
+
+                                    <a href="tel:+51999999999" class="nos-contact-item">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <span>(01) 370 5481 – Anexo 1007</span>
+                                    </a>
+
+                                    <a href="mailto:Logistica@tecfresh.com" class="nos-contact-item">
+                                        <i class="fa-solid fa-envelope"></i>
+                                        <span>Logistica3@tecfresh.com</span>
+                                    </a>
+
+                                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"
+                                        class="nos-contact-item">
+                                        <i class="fa-brands fa-linkedin-in"></i>
+                                        <span>Amado Augusto Zamudio</span>
+                                    </a>
+                                </div>
+                        </article>
+
+
+                        <article class="nos-person">
+                            <div class="nos-person-avatar">
+                                <img src="img/ABRAHAM.jpg" alt="Fotografía del Integrante 08" loading="lazy">
+                            </div>
+
+                            <div class="nos-person-info">
+                                <span class="nos-person-level">LOGÍSTICA</span>
+                                <h3>Abraham Zamudio</h3>
+                                <p>Asistente Logística</p>
+                                <div class="nos-contact-details">
+
+                                    <a href="tel:+51999999999" class="nos-contact-item">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <span>+51 997 334 970</span>
+                                    </a>
+
+                                    <a href="tel:+51999999999" class="nos-contact-item">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <span>(01) 370 5481 – Anexo 1007</span>
+                                    </a>
+
+                                    <a href="mailto:Logistica@tecfresh.com" class="nos-contact-item">
+                                        <i class="fa-solid fa-envelope"></i>
+                                        <span>Logistica3@tecfresh.com</span>
+                                    </a>
+
+                                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"
+                                        class="nos-contact-item">
+                                        <i class="fa-brands fa-linkedin-in"></i>
+                                        <span>Abraham Zamudio</span>
+                                    </a>
+                                </div>
+                        </article>
+
+
+                        <article class="nos-person">
+                            <div class="nos-person-avatar">
+                                <img src="img/ESTEFFEN.jpg" alt="Fotografía del Integrante 06" loading="lazy">
+                            </div>
+
+                            <div class="nos-person-info">
+                                <span class="nos-person-level">SERVICIO TÉCNICO</span>
+                                <h3>Esteffen Medina</h3>
+                                <p>Soporte técnico</p>
+                                <div class="nos-contact-details">
+
+                                    <a href="tel:+51999999999" class="nos-contact-item">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <span>+51 915 015 977</span>
+                                    </a>
+
+                                    <a href="tel:+51999999999" class="nos-contact-item">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <span>(01) 370 5481 – Anexo 1002</span>
+                                    </a>
+
+                                    <a href="mailto:Logistica@tecfresh.com" class="nos-contact-item">
+                                        <i class="fa-solid fa-envelope"></i>
+                                        <span>ServicioTecnico@tecfresh.com</span>
+                                    </a>
+
+                                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"
+                                        class="nos-contact-item">
+                                        <i class="fa-brands fa-linkedin-in"></i>
+                                        <span>Esteffen Medina</span>
+                                    </a>
+                                </div>
+                        </article>
+
+
+
+                        <article class="nos-person">
+                            <div class="nos-person-avatar">
+                                <img src="img/MARK.jpg" alt="Fotografía del Integrante 06" loading="lazy">
+                            </div>
+
+                            <div class="nos-person-info">
+                                <span class="nos-person-level">MARKETING Y PUBLICIDAD</span>
+                                <h3>Mark Cuba</h3>
+                                <p>Publicidad</p>
+<div class="nos-contact-details">
+
+                                    <a href="tel:+51999999999" class="nos-contact-item">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <span>+51 997 334 970</span>
+                                    </a>
+
+                                    <a href="tel:+51999999999" class="nos-contact-item">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <span>(01) 370 5481 – Anexo 1006</span>
+                                    </a>
+
+                                    <a href="mailto:Logistica@tecfresh.com" class="nos-contact-item">
+                                        <i class="fa-solid fa-envelope"></i>
+                                        <span>MarkCuba@tecfresh.com</span>
+                                    </a>
+
+                                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"
+                                        class="nos-contact-item">
+                                        <i class="fa-brands fa-linkedin-in"></i>
+                                        <span>Mark Cuba</span>
+                                    </a>
+                                </div>
+                        </article>
+                                
+
+                    </div>
+                </div>
+
+            </div>
+
+            <p class="nos-team-note">
+                <i class="fa-solid fa-circle-info"></i>
+                Los nombres, cargos y funciones de este organigrama son
+                referenciales y deben adaptarse a la estructura real de Tecfresh.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+             CIERRE CORPORATIVO
+        ====================================== -->
+
+    <section class="nos-cta">
+
+        <div class="nos-cta-content">
+
+            <span class="nos-section-kicker">
+                ESTAMOS PARA AYUDARTE
+            </span>
+
+            <h2>
+                Construyamos mejores
+                <span>soluciones juntos.</span>
+            </h2>
+
+            <p>
+                Cuéntanos qué necesitas medir. Nuestro equipo puede
+                orientarte para encontrar una alternativa adecuada
+                para tu operación.
+            </p>
+
+            <a href="contacto.html" class="nos-btn-primary">
+                Contactar con Tecfresh
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </section>
+
+    </main>
+
+
+    <!-- =====================================
+         PIE DE PÁGINA
+    ====================================== -->
+
+    <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+
+      <!-- BRAND -->
+      <div class="footer-brand">
+
+
+        <p>
+          Innovación tecnológica para agricultura inteligente,
+          automatización, monitoreo IoT y soluciones profesionales.
+        </p>
+
+        <div class="footer-socials">
+          <a href="#">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+
+          <a href="#">
+            <i class="fab fa-youtube"></i>
+          </a>
+
+          <a href="#">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- NAVEGACION -->
+      <div class="footer-column">
+
+        <h3>Navegación</h3>
+
+        <a href="#">Inicio</a>
+        <a href="#">Productos</a>
+        <a href="#">Categorías</a>
+        <a href="#">Empresas</a>
+        <a href="#">Contacto</a>
+
+      </div>
+
+      <!-- ATENCION -->
+      <div class="footer-column">
+        <h3>Atención al Cliente</h3>
+        <p>Lun - Vie: 8:30 am - 6:00 pm</p>
+        <p>Sáb: 9:00 am - 1:00 pm</p>
+        <a href="#">
+          Libro de Reclamaciones
+        </a>
+
+      </div>
+
+      <!-- CONTACTO -->
+      <div class="footer-column">
+        <h3>Contacto Oficial</h3>
+        <p>RUC: 20500000001</p>
+        <p>+51 999 999 999</p>
+        <p>ventas@tecfresh.com</p>
+        <p>Lima, Perú</p>
+        <div class="payments">
+          <span>VISA</span>
+          <span>MasterCard</span>
+          <span>Yape</span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- FOOTER BOTTOM -->
+
+    <div class="footer-bottom">
+      <div class="footer-links">
+        <a href="#">Términos y Condiciones</a>
+        <a href="#">Política de Privacidad</a>
+        <a href="#">Cookies</a>
+      </div>
+
+      <div class="footer-copy">
+
+        © 2026 Tecfresh.com — Todos los derechos reservados.
+      </div>
+
+    </div>
+
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+  <script src="supabase.js"></script>
+  <script src="productosweb.js"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>
+
+
+    <script src="nosotros.js"></script>
+
+</body>
+
+</html>

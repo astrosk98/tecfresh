@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+    content="TecfreshNews: noticias, tendencias y actualidad de la agroindustria.">
+
+  <title>TecfreshNews | Actualidad del agro</title>
+
+  <link rel="stylesheet" href="tecfreshnews.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+
+
+<!-- TOPBAR TECFRESH -->
+    <div class="topbar">
+        <div class="topbar-right">
+
+            <div class="top-dropdown">
+                <span data-lang="deliverToPeru" class="top-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Entregar en Perú
+                </span>
+            </div>
+
+            <div class="top-dropdown">
+                <span class="top-item" id="currentLanguage">ES</span>
+                <div class="top-dropdown-content">
+                    <a href="#" onclick="changeLanguage('es');return false;">Español</a>
+                    <a href="#" onclick="changeLanguage('en');return false;">English</a>
+                </div>
+            </div>
+
+            <div class="top-dropdown">
+                <span class="top-item" id="currentCurrency">PEN</span>
+                <div class="top-dropdown-content">
+                    <a href="#" onclick="changeCurrency('PEN');return false;">Soles (PEN)</a>
+                    <a href="#" onclick="changeCurrency('USD');return false;">Dólares (USD)</a>
+                </div>
+            </div>
+
+            <a href="#" class="top-item"><i class="fa-solid fa-cart-shopping"></i> Carrito</a>
+            <a href="#" class="top-item">Iniciar sesión</a>
+            <a href="#" class="create-account">Crear cuenta</a>
+
+        </div>
+    </div>
+
+  <!-- CABECERA -->
+  <header class="header">
+
+  <!-- LOGO -->
+  <div class="header-left">
+    <a href="index.html">
+      <img
+        class="logo-img"
+        src="img/logo.tecfresh.webp"
+        alt="TECFRESH - Soluciones para la agroindustria"
+      >
+    </a>
+  </div>
+
+  <!-- BUSCADOR -->
+  <div class="header-search">
+
+    <div class="search-box">
+      <i class="fas fa-search"></i>
+
+      <input
+  id="searchNews"
+  type="search"
+  placeholder="Buscar noticias..."
+  aria-label="Buscar noticias"
+>
+
+      <button type="button">Buscar</button>
+    </div>
+
+    <div id="searchDropdown" class="search-dropdown">
+      <div id="searchPreview" class="search-preview"></div>
+      <div id="searchResults" class="search-results"></div>
+    </div>
+
+  </div>
+
+  <!-- MENÚ PRINCIPAL -->
+  <div class="header-right">
+
+    <nav class="menu">
+      <a href="index.html">Inicio</a>
+      <a href="tienda.html">Tienda</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="contacto.html">Contacto</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="blog.html">Blog</a>
+      <a href="tecfreshnews.html" aria-current="page">TecfreshNews</a>
+      <a href="documentos.html" data-lang="documents">Documentos</a>
+    </nav>
+
+  </div>
+
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="tecfreshnews.css">
+</header>
+
+  <main class="tn-page">
+
+    <!-- BANNER PRINCIPAL -->
+    <section class="tn-masthead">
+
+      <div class="tn-wrap">
+
+        <span class="tn-kicker">
+          <i></i>
+          INFORMACIÓN PARA EL SECTOR AGROINDUSTRIAL
+        </span>
+
+        <div class="tn-mast-row">
+
+          <div>
+            <h1>
+              Tecfresh<span>News</span>
+            </h1>
+
+            <p>
+              Las noticias que mueven al agro.
+              Información, innovación y tendencias
+              para tomar mejores decisiones.
+            </p>
+          </div>
+
+          <aside class="tn-edition">
+
+            <small>BOLETÍN QUINCENAL</small>
+
+            <strong id="editionCurrent">
+              Edición N.º 93
+            </strong>
+
+            <span id="editionDate">
+              Noticias del sector
+            </span>
+
+          </aside>
+
+        </div>
+
+        <div class="tn-topics">
+          <span>Agroexportación</span>
+          <span>Clima</span>
+          <span>Agrotecnología</span>
+          <span>Agua y riego</span>
+          <span>Mercados</span>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- NOTICIA DESTACADA -->
+    <section class="tn-wrap tn-section">
+
+      <div class="tn-heading">
+
+        <div>
+          <small>LO MÁS DESTACADO</small>
+          <h2>En portada</h2>
+        </div>
+
+        <span class="tn-note">
+          <i></i>
+          Selección editorial
+        </span>
+
+      </div>
+
+
+      <article class="tn-feature">
+
+        <div
+          class="tn-feature-img"
+          id="featuredImage"
+          role="img"
+          aria-label="Cultivo agrícola">
+        </div>
+
+        <div class="tn-feature-copy">
+
+          <span class="tn-category" id="featuredCategory">
+            Agroexportación
+          </span>
+
+          <time id="featuredDate"></time>
+
+          <h2 id="featuredTitle"></h2>
+
+          <p id="featuredSummary"></p>
+
+          <div class="tn-feature-bottom">
+
+            <span id="featuredReading"></span>
+
+            <button
+              class="tn-btn tn-primary"
+              id="featuredRead"
+              type="button">
+              Leer noticia <b>→</b>
+            </button>
+
+          </div>
+
+        </div>
+
+      </article>
+
+    </section>
+
+
+    <!-- LISTADO DE NOTICIAS -->
+    <section
+      class="tn-wrap tn-section tn-latest"
+      id="noticias">
+
+      <div class="tn-heading tn-heading-latest">
+
+        <div>
+          <small>ACTUALIDAD AGROINDUSTRIAL</small>
+
+          <h2>Últimas noticias</h2>
+
+          <p>
+            Información seleccionada para productores,
+            exportadores y profesionales del sector.
+          </p>
+        </div>
+
+        <label class="tn-search">
+
+          <span>⌕</span>
+
+          <input
+            id="searchNews"
+            type="search"
+            placeholder="Buscar noticias..."
+            aria-label="Buscar noticias">
+
+        </label>
+
+      </div>
+
+
+      <!-- FILTROS -->
+      <div class="tn-filters" id="filters">
+
+        <button class="active" data-cat="Todas">
+          Todas
+        </button>
+
+        <button data-cat="Agroexportación">
+          Agroexportación
+        </button>
+
+        <button data-cat="Clima">
+          Clima
+        </button>
+
+        <button data-cat="Agrotecnología">
+          Agrotecnología
+        </button>
+
+        <button data-cat="Agua y riego">
+          Agua y riego
+        </button>
+
+        <button data-cat="Mercados">
+          Mercados
+        </button>
+
+      </div>
+
+
+      <!-- JAVASCRIPT CARGA AQUÍ LAS NOTICIAS -->
+      <div
+        class="tn-grid"
+        id="newsGrid"
+        aria-live="polite">
+      </div>
+
+
+      <div class="tn-empty" id="emptyState" hidden>
+        No encontramos noticias con esos criterios.
+        Prueba otra búsqueda o categoría.
+      </div>
+
+
+      <div class="tn-more">
+
+        <button
+          class="tn-btn tn-outline"
+          id="moreNews"
+          type="button">
+          Ver más noticias ↓
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- BLOQUE DE CONTACTO -->
+    <section class="tn-subscribe">
+
+      <div class="tn-wrap tn-subscribe-inner">
+
+        <div class="tn-mail-icon">✉</div>
+
+        <div>
+
+          <small>EDICIÓN QUINCENAL</small>
+
+          <h2>El agro en tu correo</h2>
+
+          <p>
+            Consulta las ediciones de TecfreshNews
+            y mantente al día con las noticias
+            más relevantes del sector.
+          </p>
+
+        </div>
+
+        <a
+          class="tn-btn tn-light"
+          href="index.html#contacto">
+          Contactar con Tecfresh →
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- ARCHIVO HISTÓRICO -->
+    <section
+      class="tn-wrap tn-section"
+      id="ediciones">
+
+      <div class="tn-heading">
+
+        <div>
+          <small>NUESTRO HISTORIAL</small>
+
+          <h2>Archivo de ediciones</h2>
+
+          <p>
+            Consulta los boletines quincenales
+            anteriores de TecfreshNews.
+          </p>
+        </div>
+
+      </div>
+
+
+      <div class="tn-archive">
+
+        <div>
+
+          <strong class="tn-number">
+            90<span>+</span>
+          </strong>
+
+          <h3>
+            Ediciones compartiendo actualidad del agro
+          </h3>
+
+          <p>
+            Agrega los enlaces de tus boletines archivados
+            para que tus clientes puedan consultarlos
+            desde esta sección.
+          </p>
+
+        </div>
+
+
+        <div class="tn-archive-form">
+
+          <label for="editionSelect">
+            Seleccionar edición
+          </label>
+
+          <select id="editionSelect">
+            <option value="">Elige una edición</option>
+          </select>
+
+          <a
+            id="editionOpen"
+            class="tn-btn tn-primary disabled"
+            href="#"
+            aria-disabled="true">
+            Abrir edición →
+          </a>
+
+          <small>
+            Solo se abrirán las ediciones que tengan
+            una URL configurada.
+          </small>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="tn-footer">
+
+    <div class="tn-wrap tn-footer-inner">
+
+      <div>
+
+        <a class="tn-footer-logo" href="index.html">
+          TECFRESH<span>NEWS</span>
+        </a>
+
+        <p>
+          Información para una agroindustria más precisa,
+          eficiente y competitiva.
+        </p>
+
+      </div>
+
+      <nav>
+        <a href="index.html">Tecfresh</a>
+        <a href="#noticias">Noticias</a>
+        <a href="#ediciones">Ediciones anteriores</a>
+        <a href="index.html#contacto">Contacto</a>
+      </nav>
+
+    </div>
+
+    <div class="tn-wrap tn-copyright">
+      © <span id="year"></span> Tecfresh SAC.
+      Todos los derechos reservados.
+    </div>
+
+  </footer>
+
+
+  <!-- VENTANA PARA LEER UNA NOTICIA COMPLETA -->
+  <dialog class="tn-dialog" id="articleDialog">
+
+    <button
+      class="tn-close"
+      id="closeDialog"
+      type="button"
+      aria-label="Cerrar">
+      ×
+    </button>
+
+    <div
+      class="tn-dialog-img"
+      id="dialogImage">
+    </div>
+
+    <div class="tn-dialog-copy">
+
+      <span class="tn-category" id="dialogCategory"></span>
+
+      <time id="dialogDate"></time>
+
+      <h2 id="dialogTitle"></h2>
+
+      <p
+        class="tn-dialog-summary"
+        id="dialogSummary">
+      </p>
+
+      <div id="dialogBody"></div>
+
+      <p class="tn-source" id="dialogSource"></p>
+
+    </div>
+
+  </dialog>
+
+
+  <!-- ARCHIVO JAVASCRIPT -->
+  <script src="tecfreshnews.js"></script>
+
+</body>
+</html>

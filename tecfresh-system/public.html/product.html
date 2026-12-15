@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Tecfresh - Producto
+    </title>
+
+    <link rel="stylesheet" href="product.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- =========================================
+HEADER
+========================================= -->
+
+    <header class="header">
+
+        <!-- TOPBAR -->
+
+        <div class="topbar">
+
+            <div class="topbar-left">
+
+                <span>
+                    Soluciones profesionales para agricultura y laboratorio
+                </span>
+
+            </div>
+
+            <div class="topbar-right">
+
+                <a href="#">Soporte técnico</a>
+
+                <a href="#">Cotizaciones</a>
+
+                <a href="#">Contacto</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- HEADER PRINCIPAL -->
+
+        <div class="header-main">
+
+            <!-- LOGO -->
+
+            <a href="index.html" class="logo-area">
+
+                <img src="img/logo.tecfresh.webp" alt="Tecfresh" class="logo">
+
+            </a>
+
+
+            <!-- BUSCADOR -->
+
+            <div class="search-wrapper">
+
+                <div class="search-box">
+
+                    <input type="text" id="searchInput" placeholder="Buscar equipos, sensores, reactivos..."
+                        autocomplete="off">
+
+                    <button type="button">
+
+                        Buscar
+
+                    </button>
+
+                </div>
+
+                <div class="search-results" id="searchResults">
+                </div>
+
+            </div>
+
+
+            <!-- ICONOS -->
+
+            <div class="header-actions">
+
+                <button class="header-action-btn">
+
+                  <i class="fa-regular fa-heart"></i>
+
+                </button>
+
+                <button class="header-action-btn">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                </button>
+
+                <button class="header-action-btn">
+
+                    <i class="fa-regular fa-user"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- MENU CATEGORIAS -->
+
+        <nav class="navbar">
+
+
+            
+            <a href="productos.html?uso=SUELO"><i class="fa-solid fa-seedling"></i>
+                Suelo
+            </a>
+
+            <a href="productos.html?uso=AGUA">
+                <i class="fa-solid fa-droplet"></i>
+                Agua
+            </a>
+
+            <a href="productos.html?uso=PLANTA">
+                <i class="fa-brands fa-pagelines"></i>
+                Planta
+            </a>
+
+            <a href="productos.html?uso=CLIMA">
+                <i class="fa-regular fa-sun"></i>
+                Clima
+            </a>
+
+            <a href="productos.html?uso=LABORATORIO">
+                <i class="fa-solid fa-flask"></i>
+                Laboratorio
+            </a>
+
+            <a href="productos.html?uso=ALIMENTOS">
+                <i class="fa-solid fa-wheat-awn"></i>
+                Alimentos
+            </a>
+
+        </nav>
+
+
+        <!-- BENEFICIOS -->
+
+        <div class="trust-bar">
+
+            <div><i class="fa-solid fa-truck-fast"></i> Envíos rápidos</div>
+
+            <div><i class="fa-solid fa-shield-halved"></i> Garantía oficial</div>
+
+            <div><i class="fa-solid fa-headset"></i> Soporte técnico especializado</div>
+
+            <div><i class="fa-regular fa-credit-card"></i> Pago seguro</div>
+
+        </div>
+
+    </header>
+    <!-- =========================================
+PRODUCTO
+========================================= -->
+
+    <section class="product-layout">
+
+        <!-- =========================================
+    GALERÍA
+    ========================================= -->
+
+
+<div class="product-gallery">
+    <div class="product-main-image">
+        <img id="productImage" alt="Producto">
+    </div>
+    <div class="product-thumbs" id="productThumbs"></div>
+</div>
+
+        <!-- =========================================
+    SIDEBAR
+    ========================================= -->
+
+        <div class="product-sidebar">
+
+
+            <!-- TAGS -->
+
+            <div class="product-badges">
+
+                
+            </div>
+
+            <div class="brand-logo-container">
+
+    <img
+        id="brandLogo"
+        class="brand-logo"
+        src=""
+        alt="Marca"
+    >
+
+</div>
+
+            <!-- TITULO -->
+
+            <h1 class="product-title" id="productTitle">
+            </h1>
+
+
+            <!-- DESCRIPCIÓN CORTA -->
+
+            <p class="product-short-description" id="productShortDescription">
+            </p>
+
+
+            <!-- SKU -->
+
+            <div class="product-code">
+
+                Código:
+
+                <span id="productSku">
+                </span>
+
+            </div>
+
+
+            <!-- STOCK -->
+
+            <div id="stockBadge" class="stock-badge"></div>
+
+
+            <!-- PRECIO -->
+
+            <div class="product-price-box">
+
+                <span class="price-label">
+
+                    Precio incluye I.G.V.
+
+                </span>
+
+                <div class="product-price" id="productPrice">
+                </div>
+
+            </div>
+
+
+            <!-- CANTIDAD -->
+
+            <div class="qty-wrapper">
+
+                <span class="qty-label">
+
+                    Cantidad
+
+                </span>
+
+                <div class="qty-box">
+
+                    <button type="button" id="minusQty" class="qty-btn">
+                        −
+                    </button>
+
+                    <input type="number" id="qtyInput" value="1" min="1" readonly>
+
+                    <button type="button" id="plusQty" class="qty-btn">
+                        +
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOTONES -->
+
+            <div class="product-actions">
+
+                <button class="btn-cart">
+
+                    🛒 Agregar al carrito
+
+                </button>
+
+                <button class="btn-buy">
+
+                    Comprar ahora
+
+                </button>
+
+            </div>
+
+
+            <!-- BENEFICIOS -->
+
+            <div class="product-benefits">
+
+                <div class="benefit">
+
+                    ✔ Garantía oficial
+
+                </div>
+
+                <div class="benefit">
+
+                    ✔ Soporte técnico
+
+                </div>
+
+                <div class="benefit">
+
+                    ✔ Envíos a todo el Perú
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+TABS
+========================================= -->
+
+    <section class="product-tabs">
+
+
+        <!-- NAV -->
+
+        <div class="tabs-nav">
+
+            <button class="tab-btn active">
+
+                Descripción
+
+            </button>
+
+            <button class="tab-btn">
+
+                Especificaciones
+
+            </button>
+
+            <button class="tab-btn">
+
+                Valoraciones
+
+            </button>
+
+            <button class="tab-btn">
+
+                Relacionados
+
+            </button>
+            <button class="tab-btn">Ficha Técnica</button>
+
+        </div>
+
+
+        <!-- =========================================
+    DESCRIPCIÓN
+    ========================================= -->
+
+        <div class="tab-content active">
+
+            <h2 class="tab-title">
+
+                Descripción
+
+            </h2>
+
+            <p id="tabDescription" class="tab-description">
+            </p>
+
+        </div>
+
+
+        <!-- =========================================
+    ESPECIFICACIONES
+    ========================================= -->
+
+        <div class="tab-content">
+
+            <h2 class="tab-title">
+
+                Especificaciones Técnicas
+
+            </h2>
+
+            <div class="specs-grid" id="specsGrid">
+            </div>
+
+        </div>
+
+
+        <!-- =========================================
+    VALORACIONES
+    ========================================= -->
+
+       <div class="tab-content">
+
+    <h2 class="tab-title">
+        Valoraciones
+    </h2>
+
+    <div class="review-summary">
+
+        <div class="review-count">
+            Aún no hay valoraciones publicadas
+            para este producto.
+        </div>
+
+    </div>
+
+</div>
+
+
+       <!-- RELACIONADOS -->
+
+<div class="tab-content">
+
+    <h2 class="tab-title">
+        Productos relacionados
+    </h2>
+
+    <div class="related-grid" id="relatedProducts">
+    </div>
+
+</div>
+
+
+<!-- FICHA TÉCNICA -->
+
+<div class="tab-content">
+    <h2 class="tab-title">
+        Ficha Técnica</h2>
+
+    <div class="resources-grid" id="technicalSheet"></div>
+</div>
+
+</section>
+
+    <!-- =========================================
+FOOTER
+========================================= -->
+
+<!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+
+      <!-- BRAND -->
+      <div class="footer-brand">
+
+
+        <p>
+          Innovación tecnológica para agricultura inteligente,
+          automatización, monitoreo IoT y soluciones profesionales.
+        </p>
+
+        <div class="footer-socials">
+          <a href="#">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+
+          <a href="#">
+            <i class="fab fa-instagram"></i>
+          </a>
+
+          <a href="#">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- NAVEGACION -->
+      <div class="footer-column">
+
+        <h3>Navegación</h3>
+
+        <a href="#">Inicio</a>
+        <a href="#">Productos</a>
+        <a href="#">Categorías</a>
+        <a href="#">Empresas</a>
+        <a href="#">Contacto</a>
+
+      </div>
+
+      <!-- ATENCION -->
+      <div class="footer-column">
+        <h3>Atención al Cliente</h3>
+        <p>Lun - Vie: 8:30 am - 6:00 pm</p>
+        <p>Sáb: 9:00 am - 1:00 pm</p>
+        <a href="#">
+          Libro de Reclamaciones
+        </a>
+
+      </div>
+
+      <!-- CONTACTO -->
+      <div class="footer-column">
+        <h3>Contacto Oficial</h3>
+        <p>RUC: 20500000001</p>
+        <p>+51 999 999 999</p>
+        <p>ventas@tecfresh.com</p>
+        <p>Lima, Perú</p>
+        <div class="payments">
+          <span>VISA</span>
+          <span>MasterCard</span>
+          <span>Yape</span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- FOOTER BOTTOM -->
+
+    <div class="footer-bottom">
+      <div class="footer-links">
+        <a href="#">Términos y Condiciones</a>
+        <a href="#">Política de Privacidad</a>
+        <a href="#">Cookies</a>
+      </div>
+
+      <div class="footer-copy">
+
+        © 2026 Tecfresh.com — Todos los derechos reservados.
+      </div>
+
+    </div>
+
+  </footer>
+
+    <!-- =========================================
+SCRIPT TABS
+========================================= -->
+
+    <script>
+
+        const buttons =
+            document.querySelectorAll(".tab-btn");
+
+        const panels =
+            document.querySelectorAll(".tab-content");
+
+
+        buttons.forEach((button, index) => {
+
+            button.addEventListener("click", () => {
+
+                buttons.forEach(btn =>
+                    btn.classList.remove("active")
+                );
+
+                panels.forEach(panel =>
+                    panel.classList.remove("active")
+                );
+
+                button.classList.add("active");
+
+                panels[index].classList.add("active");
+
+            });
+
+        });
+
+    </script>
+
+
+    <!-- =========================================
+SCRIPTS
+========================================= -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+
+    <script src="supabase.js"></script>
+
+    <script src="product.js"></script>
+
+</body>
+
+</html>
