@@ -859,39 +859,46 @@ function mostrarPreviewProducto(id) {
     searchPreview.classList.add("active");
 }
 
-/* PREVISUALIZAR AL PASAR EL MOUSE */
 
+/* =========================================
+   PREVISUALIZAR Y ABRIR PRODUCTOS
+========================================= */
+
+// Al pasar el mouse sobre un resultado,
+// mostrar su ficha de vista previa.
 if (searchResults) {
-
     searchResults.addEventListener("mouseover", function(e) {
-
         const boton = e.target.closest("[data-product-id]");
 
         if (!boton) return;
 
         mostrarPreviewProducto(boton.dataset.productId);
-
     });
+}
 
-    /* ABRIR PRODUCTO */
+// IMPORTANTE: el botón Ver producto está dentro
+// de searchPreview, no dentro de searchResults.
+if (searchPreview) {
+    searchPreview.addEventListener("click", function(e) {
 
-    searchResults.addEventListener("click", function(e) {
-
-        const boton = e.target.closest("[data-product-id]");
+        const boton = e.target.closest(".preview-product-button");
 
         if (!boton) return;
 
         const id = boton.dataset.productId;
 
-        if (typeof window.abrirProducto === "function") {
-            window.abrirProducto(id);
-        } else {
-            window.location.href =
-                `product.html?id=${encodeURIComponent(id)}`;
+        if (!id) {
+            console.error("No se encontró el ID del producto.");
+            return;
         }
+
+        window.location.href =
+            `product.html?id=${encodeURIComponent(id)}`;
 
     });
 }
+
+
 
 
 // Buscar mientras se escribe.
