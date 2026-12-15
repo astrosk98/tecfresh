@@ -356,7 +356,7 @@ transform:translateY(0);
 .small-menu{
 
     position: fixed;
-    top: 175px; /* debajo de la barra superior */
+    top: 170px; /* debajo de la barra superior */
     left: 0;
     width: 100%;
     background: #fff;
@@ -6111,7 +6111,7 @@ body .shop-layout .products-content #productosGrid .product-card {
 
     /* Los menús se abren por debajo de las barras, no encima del contenido */
     .small-menu {
-        top: 189px !important;
+        top: 215px !important;
         z-index: 10030 !important;
         padding: 28px 0 !important;
         border-top: 1px solid #e8eef5;
@@ -7641,3 +7641,4 @@ body .pagina-parametro .products-content {
         padding-top: 221px !important;
     }
 }
+
