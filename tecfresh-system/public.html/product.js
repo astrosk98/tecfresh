@@ -81,19 +81,11 @@
     }
 
 
-    function monedaActual() {
 
-        try {
+function monedaActual() {
+    return "USD";
+}
 
-            return localStorage.getItem("currency") || "PEN";
-
-        } catch (error) {
-
-            return "PEN";
-
-        }
-
-    }
 
 
     function formatearMoneda(valor, moneda) {
