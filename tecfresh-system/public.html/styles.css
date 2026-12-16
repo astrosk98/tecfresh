@@ -7538,36 +7538,41 @@ body .pagina-parametro .products-content {
    AVISO SUPERIOR TECFRESH
 ========================================= */
 
+
+/* BANNER SUPERIOR INFORMATIVO TECFRESH */
 .announcement-bar {
-    display: flex;
-    position: relative;
-    width: 100%;
-    height: 32px;
-    overflow: hidden;
-    align-items: center;
-    background: #09376b;
-    z-index: 99999;
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 32px !important;
+    min-height: 32px !important;
+    display: flex !important;
+    align-items: center !important;
+    overflow: hidden !important;
+    background: #00509d !important;
+    z-index: 10050 !important;
 }
 
 .announcement-track {
-    display: flex;
-    flex: 0 0 auto;
-    width: max-content;
-    white-space: nowrap;
-    animation: tecfreshMarquee 18s linear infinite;
+    display: flex !important;
+    flex: 0 0 auto !important;
+    width: max-content !important;
+    white-space: nowrap !important;
+    animation: avisoTecfresh 20s linear infinite !important;
+    will-change: transform;
 }
 
 .announcement-track span {
-    flex: 0 0 auto;
-    display: block;
-    padding-right: 100px;
-    color: #fff !important;
-    font-size: 12px;
-    font-weight: 600;
+    display: block !important;
+    flex: 0 0 auto !important;
+    padding-right: 100px !important;
+    color: #ffffff !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
 }
 
-/* Entra desde fuera del extremo derecho */
-@keyframes tecfreshMarquee {
+@keyframes avisoTecfresh {
     from {
         transform: translateX(100vw);
     }
@@ -7576,19 +7581,6 @@ body .pagina-parametro .products-content {
     }
 }
 
-.announcement-bar:hover .announcement-track {
-    animation-play-state: paused;
-}
-
-@media (max-width: 768px) {
-    .announcement-bar {
-        height: 30px;
-    }
-
-    .announcement-track span {
-        font-size: 11px;
-    }
-}
 
 
 
@@ -7642,3 +7634,129 @@ body .pagina-parametro .products-content {
     }
 }
 
+
+
+
+
+/* =========================================
+   AVISO DE PRECIOS - TECFRESH
+========================================= */
+
+.announcement-bar {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 32px !important;
+    display: flex !important;
+    align-items: center !important;
+    overflow: hidden !important;
+    background: #087c35 !important;
+    z-index: 10050 !important;
+}
+
+.announcement-track {
+    display: flex !important;
+    width: max-content !important;
+    flex-shrink: 0 !important;
+    white-space: nowrap !important;
+    animation: tecfreshAviso 18s linear infinite !important;
+}
+
+.announcement-track span {
+    display: block !important;
+    flex-shrink: 0 !important;
+    padding-right: 100px !important;
+    color: #ffffff !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+}
+
+@keyframes tecfreshAviso {
+    0% {
+        transform: translateX(100vw);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+/* POSICIÓN DEL ENCABEZADO */
+
+@media (min-width: 601px) {
+
+    .announcement-bar {
+        top: 0 !important;
+    }
+
+    .topbar {
+        top: 32px !important;
+    }
+
+    .header {
+        top: 68px !important;
+    }
+
+    .top-menu {
+        top: 163px !important;
+    }
+
+    body {
+        padding-top: 221px !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .announcement-bar {
+        height: 30px !important;
+    }
+
+    .announcement-track span {
+        font-size: 11px !important;
+    }
+}
+
+
+
+/* AVISO SUPERIOR TECFRESH - CONFIGURACIÓN FINAL */
+
+.announcement-bar {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 32px !important;
+    min-height: 32px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    overflow: hidden !important;
+    background: #064477 !important;
+    z-index: 999999 !important;
+}
+
+.announcement-track {
+    display: flex !important;
+    flex: 0 0 auto !important;
+    width: max-content !important;
+    white-space: nowrap !important;
+    animation: tecfreshDesplazamiento 20s linear infinite !important;
+}
+
+.announcement-track span {
+    display: block !important;
+    flex: 0 0 auto !important;
+    padding-right: 100px !important;
+    color: #ffffff !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+}
+
+@keyframes tecfreshDesplazamiento {
+    from {
+        transform: translateX(100vw);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
