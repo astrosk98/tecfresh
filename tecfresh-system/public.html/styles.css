@@ -6611,17 +6611,10 @@ body .shop-layout .products-content #productosGrid .product-card {
 }
 
 /* OSCURECER IMÁGENES PARA LEER EL TEXTO */
+/* IMÁGENES DEL BANNER SIN CAPA AZUL */
 .hero-banner-image .hero-backgrounds::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(
-        90deg,
-        rgba(3, 35, 75, .78),
-        rgba(3, 50, 95, .35),
-        rgba(3, 50, 95, .08)
-    );
-    pointer-events: none;
+    content: none !important;
+    display: none !important;
 }
 
 /* TEXTO Y BOTONES POR ENCIMA */

@@ -980,10 +980,10 @@ const translations = {
         allCategories:"Todas las categorías",
         
         distributors:"Distribuidores Autorizados",
-        orders:"Pedidos y logística",
-        tracking:"Tracking de pedidos",
+        orders:"Pedidos y tracking",
+        tracking:"Servicio Técnico",
         calibration:"Servicio de calibración",
-        offers:"Novedades y ofertas",
+        offers:"Novedades",
 
         heroTitle:"Soluciones Tecnológicas para agricultura",
 
