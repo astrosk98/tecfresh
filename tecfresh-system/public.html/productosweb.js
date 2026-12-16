@@ -82,25 +82,40 @@ productosVisibles.forEach(producto => {
         const imagen = producto.imagen_url?.trim()
             || "https://ardzgpxgunynuoeocxsj.supabase.co/storage/v1/object/public/imagenes/MARCA%20DE%20AGUA.png";
 
-        const precioPen =
-            producto.precio_pen ||
-            producto.precio_soles ||
-            producto.precio ||
-            0;
 
-        const precioUsd = producto.precio_usd || 0;
+const precioPen =
+    producto.precio_pen ??
+    producto.precio_soles ??
+    producto.precio ??
+    0;
 
-        const moneda = localStorage.getItem("currency") || "PEN";
+const precioUsd = producto.precio_usd;
 
-        const precioMostrar = moneda === "USD"
-            ? "US$ " + Number(precioUsd).toLocaleString("en-US", {
-                minimumFractionDigits: 2,
-                maximumFractionDigits: 2
-            })
-            : "S/ " + Number(precioPen).toLocaleString("es-PE", {
-                minimumFractionDigits: 2,
-                maximumFractionDigits: 2
-            });
+// Identificar la página
+const monedaGuardada = localStorage.getItem("currency") || "PEN";
+
+// INICIO: siempre dólares.
+// TIENDA Y PARÁMETROS: respetan la moneda seleccionada.
+const moneda = esHome ? "USD" : monedaGuardada;
+
+let precioMostrar;
+
+if (moneda === "USD") {
+    precioMostrar = Number(precioUsd) > 0
+        ? "US$ " + Number(precioUsd).toLocaleString("en-US", {
+            minimumFractionDigits: 2,
+            maximumFractionDigits: 2
+        })
+        : "Consultar precio";
+} else {
+    precioMostrar = Number(precioPen) > 0
+        ? "S/ " + Number(precioPen).toLocaleString("es-PE", {
+            minimumFractionDigits: 2,
+            maximumFractionDigits: 2
+        })
+        : "Consultar precio";
+}
+
 
         grid.innerHTML += `
             <div class="product-card"
