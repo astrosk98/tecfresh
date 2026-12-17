@@ -7753,3 +7753,248 @@ body .pagina-parametro .products-content {
         transform: translateX(-50%);
     }
 }
+
+
+
+/* ==================================================
+   TECFRESH - MARCAS PREMIUM
+================================================== */
+
+.premium-brands {
+    background: linear-gradient(
+        110deg,
+        #07549a 0%,
+        #073b70 34%,
+        #eaf4ff 34.1%,
+        #eaf4ff 100%
+    );
+
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.premium-brands-container {
+    width: 100%;
+    max-width: 1530px;
+    min-height: 205px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 330px 1fr;
+    align-items: center;
+
+    background: linear-gradient(
+        105deg,
+        #073b70 0%,
+        #07549a 25%,
+        #eaf4ff 25.2%,
+        #eaf4ff 100%
+    );
+
+    border-radius: 20px;
+    overflow: hidden;
+
+    box-shadow: 0 12px 35px rgba(0, 47, 108, 0.10);
+
+    position: relative;
+}
+
+
+/* BLOQUE IZQUIERDO */
+
+.premium-brands-intro {
+    padding: 30px 28px 30px 40px;
+    position: relative;
+    z-index: 2;
+}
+
+.premium-label {
+    display: inline-block;
+
+    padding: 7px 15px;
+    margin-bottom: 13px;
+
+    background: #00ce53;
+    color: #ffffff;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    border-radius: 30px;
+}
+
+.premium-brands-intro h2 {
+    margin: 0 0 12px;
+
+    color: #ffffff;
+
+    font-size: 29px;
+    line-height: 1.15;
+    font-weight: 800;
+}
+
+.premium-brands-intro h2 strong {
+    display: block;
+    color: #ffffff;
+}
+
+.premium-brands-intro p {
+    margin: 0;
+
+    max-width: 270px;
+
+    color: #e5f1ff;
+
+    font-size: 13px;
+    line-height: 1.6;
+    font-weight: 500;
+}
+
+.premium-decoration {
+    margin-top: 16px;
+}
+
+.premium-decoration span {
+    display: block;
+
+    width: 55px;
+    height: 4px;
+
+    background: #00c653;
+    border-radius: 10px;
+}
+
+/* LOGOTIPOS */
+
+.premium-brands-grid {
+    padding: 25px 25px 25px 15px;
+
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 12px;
+
+    position: relative;
+    z-index: 2;
+}
+
+.premium-logo-card {
+    min-width: 0;
+    height: 100px;
+
+    padding: 16px 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #ffffff;
+    border: 1px solid rgba(255,255,255,.9);
+    border-radius: 17px;
+
+    box-shadow: 0 8px 22px rgba(0, 47, 108, 0.07);
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease,
+        border-color .3s ease;
+}
+
+.premium-logo-card:hover {
+    transform: translateY(-6px);
+
+    border-color: #00a94f;
+
+    box-shadow:
+        0 14px 28px rgba(0, 47, 108, 0.13);
+}
+
+.premium-logo-card img {
+    display: block;
+
+    width: 100%;
+    max-width: 150px;
+    max-height: 57px;
+
+    object-fit: contain;
+}
+
+/* TABLETS */
+
+@media (max-width: 1100px) {
+
+    .premium-brands-container {
+        grid-template-columns: 260px 1fr;
+    }
+
+
+    .premium-brands-intro {
+        padding-left: 25px;
+    }
+
+    .premium-brands-intro h2 {
+        font-size: 24px;
+    }
+
+    .premium-brands-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+
+    .premium-logo-card {
+        height: 80px;
+    }
+
+}
+
+/* MÓVILES */
+
+@media (max-width: 650px) {
+
+    .premium-brands-section {
+        padding: 25px 15px;
+    }
+
+    .premium-brands-container {
+        display: flex;
+        flex-direction: column;
+
+        background: linear-gradient(
+    180deg,
+    #073b70 0%,
+    #07549a 42%,
+    #eaf4ff 42.2%,
+    #eaf4ff 100%
+);
+    }
+
+    .premium-brands-intro {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 27px 24px 22px;
+    }
+
+    .premium-brands-intro h2 {
+        font-size: 27px;
+    }
+
+    .premium-brands-grid {
+        width: 100%;
+        box-sizing: border-box;
+
+        padding: 20px;
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .premium-logo-card {
+        height: 85px;
+        padding: 14px;
+    }
+
+    .premium-logo-card img {
+        max-height: 48px;
+    }
+
+}
