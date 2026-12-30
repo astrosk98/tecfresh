@@ -8271,6 +8271,11 @@ body .pagina-parametro .products-content {
         linear-gradient(#fff 0 0) content-box,
         linear-gradient(#fff 0 0);
     -webkit-mask-composite: xor;
+    mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+
+mask-composite: exclude;
     mask-composite: exclude;
 
     opacity: 0;
@@ -8481,5 +8486,108 @@ body.mobile-menu-open {
     .logo-img {
         width: 155px !important;
         max-width: 100%;
+    }
+}
+
+/* =====================================
+   BANNER RESPONSIVE PARA CELULARES
+===================================== */
+
+@media (max-width: 600px) {
+
+    #heroSlider {
+        width: 100%;
+        min-height: 520px;
+        height: auto;
+        overflow: hidden;
+    }
+
+    #heroSlider .hero-backgrounds,
+    #heroSlider .hero-bg-slide {
+        width: 100%;
+        height: 100%;
+    }
+
+    #heroSlider .hero-bg-slide {
+        background-size: contain;
+        background-position: center top;
+        background-repeat: no-repeat;
+    }
+
+    #heroSlider .hero-inner {
+        min-height: 520px;
+        padding: 25px 20px;
+    }
+
+}
+
+/* ==========================================
+   BANNER TECFRESH - ADAPTACIÓN MÓVIL
+   Samsung Galaxy y otros celulares
+========================================== */
+
+@media screen and (max-width: 768px) {
+
+    .hero-banner.hero-banner-image {
+        width: 100%;
+        min-height: 680px !important;
+        height: auto !important;
+        overflow: hidden;
+        background-color: #06264d;
+    }
+
+    .hero-banner-image .hero-backgrounds {
+        position: absolute;
+        inset: 0;
+        overflow: hidden;
+    }
+
+    .hero-banner-image .hero-bg-slide {
+        background-size: 100% auto !important;
+        background-position: center bottom !important;
+        background-repeat: no-repeat !important;
+    }
+
+    .hero-banner-image .hero-inner {
+        width: 100%;
+        min-height: 680px !important;
+        padding: 45px 24px 100px !important;
+        align-items: flex-start;
+    }
+
+    .hero-banner-image .hero-left {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-banner-image .hero-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-banner-image .hero-content h1 {
+        font-size: clamp(29px, 7vw, 38px) !important;
+        line-height: 1.15;
+        letter-spacing: -0.7px;
+    }
+
+    .hero-banner-image .hero-content p {
+        font-size: 14px !important;
+        line-height: 1.6;
+        max-width: 100%;
+    }
+
+    .hero-banner-image .hero-buttons {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .hero-banner-image .hero-arrow {
+        top: auto;
+        bottom: 35px;
+    }
+
+    .hero-banner-image .hero-dots {
+        bottom: 45px;
     }
 }
