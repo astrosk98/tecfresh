@@ -864,39 +864,77 @@ function mostrarPreviewProducto(id) {
    PREVISUALIZAR Y ABRIR PRODUCTOS
 ========================================= */
 
-// Al pasar el mouse sobre un resultado,
-// mostrar su ficha de vista previa.
+
+/* =========================================
+   PREVISUALIZAR Y ABRIR PRODUCTOS
+========================================= */
+
 if (searchResults) {
+
+    // Mostrar vista previa al pasar el cursor
     searchResults.addEventListener("mouseover", function(e) {
-        const boton = e.target.closest("[data-product-id]");
+
+        const boton = e.target.closest(".search-result-item");
 
         if (!boton) return;
 
         mostrarPreviewProducto(boton.dataset.productId);
     });
-}
 
-// IMPORTANTE: el botón Ver producto está dentro
-// de searchPreview, no dentro de searchResults.
-if (searchPreview) {
-    searchPreview.addEventListener("click", function(e) {
+    // Abrir producto al hacer clic en su nombre
+    searchResults.addEventListener("click", function(e) {
 
-        const boton = e.target.closest(".preview-product-button");
+        const boton = e.target.closest(".search-result-item");
 
         if (!boton) return;
 
         const id = boton.dataset.productId;
 
-        if (!id) {
-            console.error("No se encontró el ID del producto.");
-            return;
-        }
+        if (!id) return;
 
         window.location.href =
             `product.html?id=${encodeURIComponent(id)}`;
 
     });
 }
+
+
+
+/* =========================================
+   ABRIR PRODUCTO AL HACER CLIC EN SU FICHA
+========================================= */
+
+if (searchPreview) {
+
+    searchPreview.style.cursor = "pointer";
+
+    searchPreview.addEventListener("click", function(e) {
+
+        // Evitar que se active dos veces
+        e.preventDefault();
+
+        const boton = e.target.closest("[data-product-id]");
+
+        // Obtener el ID del producto de la ficha
+        const id = boton
+            ? boton.dataset.productId
+            : searchPreview.querySelector(
+                ".preview-product-button"
+              )?.dataset.productId;
+
+        if (!id) {
+            console.error("No se encontró el ID del producto.");
+            return;
+        }
+
+        // Abrir directamente la ficha del producto
+        window.location.href =
+            `product.html?id=${encodeURIComponent(id)}`;
+
+    });
+
+}
+
 
 
 
@@ -981,10 +1019,10 @@ const translations = {
         
         distributors:"Distribuidores Autorizados",
         orders:"Pedidos y tracking",
-        tracking:"Servicio Técnico",
-        calibration:"Servicio de calibración",
-        offers:"Novedades",
-
+tracking:"Seguimiento de pedidos",
+technicalService:"Servicio técnico",
+calibration:"Servicio de calibración",
+offers:"Novedades",
         heroTitle:"Soluciones Tecnológicas para agricultura",
 
         heroDescription:"Instrumentos de medición, sensores y automatización para maximizar precisión, productividad y control.",
@@ -1040,10 +1078,11 @@ const translations = {
         allCategories:"All Categories",
 
         distributors:"Authorized Distributors",
-        orders:"Orders & Logistics",
-        tracking:"Order Tracking",
-        calibration:"Calibration Service",
-        offers:"News & Promotions",
+        orders:"Orders & Tracking",
+tracking:"Order Tracking",
+technicalService:"Technical Service",
+calibration:"Calibration Service",
+offers:"News & Promotions",
 
         heroTitle:"Technology Solutions for Agriculture",
 
@@ -1387,5 +1426,104 @@ document.addEventListener("DOMContentLoaded", () => {
 
     showSlide(0);
     startAutoplay();
+
+});
+
+
+
+/* ==========================================
+   TECFRESH | LUXURY VIP INTERACTION
+========================================== */
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const cards = document.querySelectorAll(
+        ".premium-logo-card"
+    );
+
+    cards.forEach(card => {
+
+        card.addEventListener("pointermove", (e) => {
+
+            if (e.pointerType !== "mouse") return;
+
+            const rect = card.getBoundingClientRect();
+
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+
+            const centerX = rect.width / 2;
+            const centerY = rect.height / 2;
+
+            const rotateY = ((x - centerX) / centerX) * 5;
+            const rotateX = ((centerY - y) / centerY) * 5;
+
+            card.style.setProperty(
+                "--pointer-x", `${x}px`
+            );
+
+            card.style.setProperty(
+                "--pointer-y", `${y}px`
+            );
+
+            card.style.setProperty(
+                "--rotate-x", `${rotateX}deg`
+            );
+
+            card.style.setProperty(
+                "--rotate-y", `${rotateY}deg`
+            );
+
+        });
+
+        card.addEventListener("pointerleave", () => {
+
+            card.style.setProperty("--rotate-x", "0deg");
+            card.style.setProperty("--rotate-y", "0deg");
+
+            card.style.setProperty("--pointer-x", "50%");
+            card.style.setProperty("--pointer-y", "50%");
+
+        });
+
+    });
+
+});
+
+
+/* ==========================================
+   MENÚ LATERAL RESPONSIVE TECFRESH
+========================================== */
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const openBtn = document.getElementById("mobileMenuToggle");
+    const closeBtn = document.getElementById("mobileMenuClose");
+    const panel = document.getElementById("mobileMenuPanel");
+    const overlay = document.getElementById("mobileMenuOverlay");
+
+    if (!openBtn || !closeBtn || !panel || !overlay) return;
+
+    function abrirMenu() {
+        panel.classList.add("active");
+        overlay.classList.add("active");
+        document.body.classList.add("mobile-menu-open");
+        openBtn.setAttribute("aria-expanded", "true");
+    }
+
+    function cerrarMenu() {
+        panel.classList.remove("active");
+        overlay.classList.remove("active");
+        document.body.classList.remove("mobile-menu-open");
+        openBtn.setAttribute("aria-expanded", "false");
+    }
+
+    openBtn.addEventListener("click", abrirMenu);
+    closeBtn.addEventListener("click", cerrarMenu);
+    overlay.addEventListener("click", cerrarMenu);
+
+    document.addEventListener("keydown", e => {
+        if (e.key === "Escape") cerrarMenu();
+    });
 
 });

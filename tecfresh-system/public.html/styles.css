@@ -2529,72 +2529,160 @@ padding:20px;
     font-size: 14px;
 }
 
+
 /* ======================================================
-   CATEGORÍAS
+   CATEGORÍAS PRINCIPALES - TECFRESH
+   SIETE TARJETAS EN UNA SOLA FILA
 ====================================================== */
-.main-categories{
-    width:min(1400px,95%);
-    margin:60px auto;
+
+.main-categories {
+    width: 96%;
+    max-width: 1600px;
+    margin: 60px auto;
+    box-sizing: border-box;
 }
 
-.section-title-center{
-    text-align:center;
-    font-size:30px;
-    font-weight:800;
-    color:#002f6c;
-    margin-bottom:40px;
-    position:relative;
+.section-title-center {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 800;
+    color: #002f6c;
+    margin-bottom: 40px;
+    position: relative;
 }
 
-.section-title-center::after{
-    content:"";
-    width:80px;
-    height:5px;
-    background:#00b140;
-    display:block;
-    margin:15px auto 0;
-    border-radius:20px;
+.section-title-center::after {
+    content: "";
+    width: 80px;
+    height: 5px;
+    background: #00b140;
+    display: block;
+    margin: 15px auto 0;
+    border-radius: 20px;
 }
 
-.categories-grid{
-    display:grid;
-    grid-template-columns:repeat(6,1fr);
-    gap:20px;
+/* SIETE COLUMNAS IGUALES */
+
+.main-categories .categories-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 18px;
+    width: 100%;
+    max-width: none;
+    margin: 0 auto;
+    align-items: stretch;
 }
 
-.category-item{
-    background:#fff;
-    border-radius:18px;
-    overflow:hidden;
-    box-shadow:0 5px 20px rgba(0,0,0,.06);
-    transition:.3s;
+/* TARJETAS */
+
+.main-categories .category-item {
+    width: 100%;
+    min-width: 0;
+    height: 280px;
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .06);
+    transition: .3s;
+    display: flex;
+    flex-direction: column;
 }
 
-.category-item:hover{
-    transform:translateY(-6px);
+.main-categories .category-item:hover {
+    transform: translateY(-6px);
 }
 
-.category-item img{
-    width:100%;
-    height:180px;
-    object-fit:cover;
+/* IMÁGENES */
+
+.main-categories .category-item img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    flex-shrink: 0;
+    object-fit: cover;
+    object-position: center;
 }
 
-.category-content{
-    padding:18px;
+/* CONTENIDO */
+
+.main-categories .category-content {
+    padding: 15px 16px;
+    flex: 1;
 }
 
-.category-content h3{
-    color:#002f6c;
-    margin-bottom:10px;
-    font-size:24px;
+.main-categories .category-content h3 {
+    font-size: 19px;
+    margin: 0 0 8px;
+    color: #002f6c;
 }
 
-.category-content a{
-    text-decoration:none;
-    color:#00b140;
-    font-weight:700;
+.main-categories .category-content a {
+    color: #079b50;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
 }
+
+/* TABLETS: DESPLAZAMIENTO HORIZONTAL */
+
+@media (min-width: 601px) and (max-width: 1100px) {
+
+    .main-categories .categories-grid {
+        display: flex;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+        gap: 16px;
+        padding-bottom: 12px;
+    }
+
+    .main-categories .category-item {
+        flex: 0 0 190px;
+    }
+}
+
+/* CELULARES: DOS COLUMNAS */
+
+@media (max-width: 600px) {
+
+    .main-categories {
+        width: calc(100% - 28px);
+        margin: 35px auto 45px;
+    }
+
+    .section-title-center {
+        font-size: 28px;
+        margin-bottom: 28px;
+    }
+
+    .main-categories .categories-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+        overflow: visible;
+    }
+
+    .main-categories .category-item {
+        height: auto;
+        min-width: 0;
+    }
+
+    .main-categories .category-item img {
+        height: 145px;
+    }
+
+    .main-categories .category-content {
+        padding: 14px 12px 16px;
+    }
+
+    .main-categories .category-content h3 {
+        font-size: 17px;
+    }
+
+    .main-categories .category-content a {
+        font-size: 13px;
+    }
+}
+
 
 /* ====================================
    HEADER COMPLETO FIJO
@@ -7157,6 +7245,7 @@ body .pagina-parametro .products-content {
 
     display: -webkit-box;
     -webkit-line-clamp: 2;
+    line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
 }
@@ -7997,4 +8086,400 @@ body .pagina-parametro .products-content {
         max-height: 48px;
     }
 
+}
+
+
+
+/* SERVICIO TÉCNICO - MENÚ DESPLEGABLE */
+
+.mega-benefits {
+    list-style: none;
+    padding: 0;
+    margin: 18px 0;
+}
+
+.mega-benefits li {
+    margin-bottom: 9px;
+    color: #5b6470;
+    font-size: 14px;
+}
+
+.mega-stats {
+    display: flex;
+    gap: 35px;
+    margin: 20px 0;
+}
+
+.mega-stats div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.mega-stats strong {
+    color: #07549a;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.mega-stats span {
+    color: #7a8490;
+    font-size: 12px;
+}
+
+.mega-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mega-image img {
+    width: 100%;
+    max-width: 350px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+/* MÓVILES */
+@media (max-width: 650px) {
+    .mega-stats {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .mega-image img {
+        max-width: 100%;
+        height: 180px;
+    }
+}
+
+
+/* ==========================================
+   TECFRESH | LUXURY VIP BRAND EXPERIENCE
+========================================== */
+
+.premium-brands-container {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    perspective: 1000px;
+}
+
+.premium-logo-card {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    background: linear-gradient(
+        145deg,
+        #ffffff 0%,
+        #fafdff 55%,
+        #edf6ff 100%
+    );
+
+    border: 1px solid rgba(255,255,255,.95);
+    border-radius: 18px;
+
+    transform:
+        perspective(900px)
+        rotateX(0deg)
+        rotateY(0deg)
+        translateY(0);
+
+    transition:
+        transform .45s cubic-bezier(.2,.8,.2,1),
+        box-shadow .45s ease,
+        border-color .4s ease;
+
+    box-shadow:
+        0 7px 20px rgba(0,45,90,.06),
+        inset 0 1px 0 rgba(255,255,255,.95);
+
+    --pointer-x: 50%;
+    --pointer-y: 50%;
+}
+
+/* REFLEJO LUMINOSO */
+/* SIN HALO DE COLOR EN EL CURSOR */
+/* DESTELLO LUMINOSO */
+.premium-logo-card::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -100%;
+    width: 45%;
+    height: 200%;
+
+    background: linear-gradient(
+        110deg,
+        transparent,
+        rgba(255,255,255,.15) 30%,
+        rgba(255,255,255,.95) 50%,
+        rgba(255,255,255,.15) 70%,
+        transparent
+    );
+
+    transform: skewX(-25deg);
+    pointer-events: none;
+    z-index: 3;
+    opacity: 0;
+}
+
+.premium-logo-card:hover::before {
+    opacity: 1;
+    animation: logo-shine 1s ease-in-out;
+}
+
+@keyframes logo-shine {
+    0% {
+        left: -100%;
+        opacity: 0;
+    }
+    20% {
+        opacity: 1;
+    }
+    100% {
+        left: 160%;
+        opacity: 0;
+    }
+}
+
+/* BORDE LUMINOSO */
+.premium-logo-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+    border-radius: inherit;
+    padding: 1px;
+    pointer-events: none;
+
+    background: linear-gradient(
+        135deg,
+        transparent 25%,
+        rgba(114, 202, 255, .35) 40%,
+        rgba(255, 255, 255, .65) 50%,
+        rgba(22, 142, 232, .35) 60%,
+        transparent 75%
+    );
+
+    background-size: 250% 250%;
+    background-position: 100% 100%;
+
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+
+    opacity: 0;
+    transition: opacity .5s ease;
+}
+/* INTERACCIÓN VIP */
+.premium-logo-card:hover {
+    transform:
+        perspective(900px)
+        rotateX(var(--rotate-x, 0deg))
+        rotateY(var(--rotate-y, 0deg))
+        translateY(-4px)
+        scale(1.015);
+
+    border-color: rgba(80, 175, 255, .4);
+
+    box-shadow:
+        0 12px 25px rgba(0, 53, 105, .09),
+        0 0 10px rgba(0, 145, 255, .06);
+}
+
+
+
+.premium-logo-card:hover::after {
+    opacity: .55;
+    animation: vip-border-light 4s linear infinite;
+}
+
+/* DESTELLO SOBRE EL LOGO */
+.premium-logo-card:hover img {
+    transform: none;
+    filter: brightness(1.05);
+}
+
+/* ANIMACIÓN DEL BORDE */
+@keyframes vip-border-light {
+    0% {
+        background-position: 100% 100%;
+    }
+
+    100% {
+        background-position: 0% 0%;
+    }
+}
+
+/* RESPETO A MOVIMIENTO REDUCIDO */
+@media (prefers-reduced-motion: reduce) {
+    .premium-logo-card,
+    .premium-logo-card::before,
+    .premium-logo-card::after,
+    .premium-logo-card img {
+        transition: none !important;
+        animation: none !important;
+    }
+
+    .premium-logo-card:hover {
+        transform: none;
+    }
+}
+
+/* ==========================================
+   TECFRESH - MENÚ LATERAL PARA MÓVILES
+========================================== */
+
+.mobile-menu-toggle {
+    display: none;
+    border: none;
+    background: #07549a;
+    color: white;
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.mobile-menu-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 20, 45, .55);
+    z-index: 100000;
+}
+
+.mobile-menu-panel {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: min(82%, 340px);
+    height: 100dvh;
+    background: white;
+    z-index: 100001;
+    transform: translateX(-105%);
+    transition: transform .35s ease;
+    padding: 22px;
+    box-sizing: border-box;
+    overflow-y: auto;
+}
+
+.mobile-menu-panel.active {
+    transform: translateX(0);
+}
+
+.mobile-menu-overlay.active {
+    display: block;
+}
+
+.mobile-menu-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #e8edf2;
+}
+
+.mobile-menu-header img {
+    width: 175px;
+    max-width: 80%;
+}
+
+.mobile-menu-header button {
+    border: none;
+    background: #eef4fa;
+    color: #07549a;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+.mobile-menu-links {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+.mobile-menu-links a {
+    padding: 16px 8px;
+    text-decoration: none;
+    color: #12385f;
+    font-size: 16px;
+    font-weight: 700;
+    border-bottom: 1px solid #edf0f4;
+}
+
+.mobile-menu-links a:active {
+    color: #079b50;
+}
+
+body.mobile-menu-open {
+    overflow: hidden;
+}
+
+/* ACTIVACIÓN EN TABLETS Y CELULARES */
+
+@media (max-width: 900px) {
+
+    .mobile-menu-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .header {
+        display: grid !important;
+        grid-template-columns: auto 1fr auto;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .header-right {
+        display: none !important;
+    }
+
+    .header-search {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .top-menu-right {
+        display: none !important;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .header {
+        grid-template-columns: auto 1fr;
+        gap: 12px;
+    }
+
+    .header-left {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .mobile-menu-toggle {
+        grid-column: 2;
+        grid-row: 1;
+        justify-self: end;
+    }
+
+    .header-search {
+        grid-column: 1 / -1;
+        grid-row: 2;
+    }
+
+    .logo-img {
+        width: 155px !important;
+        max-width: 100%;
+    }
 }
