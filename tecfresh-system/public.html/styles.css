@@ -8617,3 +8617,69 @@ body.mobile-menu-open {
     }
 
 }
+
+
+/* ==========================================
+   TECFRESH - SEPARACIÓN DESKTOP Y MÓVIL
+========================================== */
+
+/* ESCRITORIO: recuperar banners horizontales */
+@media screen and (min-width: 769px) {
+
+    #heroSlider .hero-bg-slide:nth-child(1) {
+        background-image: url("img/PORTADA_PRINCIPAL.png") !important;
+        background-size: cover !important;
+        background-position: center !important;
+    }
+
+    #heroSlider .hero-bg-slide:nth-child(2) {
+        background-image: url("img/PORTADA PRINCIPAL 2.2.png") !important;
+        background-size: cover !important;
+        background-position: center !important;
+    }
+
+    #heroSlider .hero-bg-slide:nth-child(3) {
+        background-image: url("img/PORTADA PRINCIPAL 3.png") !important;
+        background-size: cover !important;
+        background-position: center !important;
+    }
+
+    #heroSlider .hero-inner {
+        display: flex !important;
+    }
+}
+
+/* MÓVILES: utilizar banners verticales */
+@media screen and (max-width: 768px) {
+
+    #heroSlider.hero-banner {
+        width: 100%;
+        height: auto !important;
+        min-height: 0 !important;
+        aspect-ratio: 1024 / 1536;
+        overflow: hidden;
+        position: relative;
+    }
+
+    #heroSlider .hero-bg-slide {
+        background-size: contain !important;
+        background-position: center center !important;
+        background-repeat: no-repeat !important;
+    }
+
+    #heroSlider .hero-bg-slide:nth-child(1) {
+        background-image: url("img/PORTADA_MOVIL_1.png") !important;
+    }
+
+    #heroSlider .hero-bg-slide:nth-child(2) {
+        background-image: url("img/PORTADA_MOVIL_2.png") !important;
+    }
+
+    #heroSlider .hero-bg-slide:nth-child(3) {
+        background-image: url("img/PORTADA_MOVIL_3.png") !important;
+    }
+
+    #heroSlider .hero-inner {
+        display: none !important;
+    }
+}
