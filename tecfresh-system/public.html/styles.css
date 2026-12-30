@@ -8542,10 +8542,11 @@ body.mobile-menu-open {
         overflow: hidden;
     }
 
-    .hero-banner-image .hero-bg-slide {
-        background-size: 100% auto !important;
-        background-position: center bottom !important;
-        background-repeat: no-repeat !important;
+.hero-banner-image .hero-bg-slide {
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+}
     }
 
     .hero-banner-image .hero-inner {
@@ -8590,4 +8591,7 @@ body.mobile-menu-open {
     .hero-banner-image .hero-dots {
         bottom: 45px;
     }
+
+    #heroSlider .hero-bg-slide:nth-child(1) {
+    background-image: url("img/PORTADA_MOVIL_1.png") !important;
 }
