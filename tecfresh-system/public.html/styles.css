@@ -8679,3 +8679,265 @@ body.mobile-menu-open {
     max-width: 620px !important;
 }
 }
+
+
+/* =====================================================
+   TECFRESH - CATÁLOGO RESPONSIVE PREMIUM
+   SOLO CELULARES Y TABLETS
+   Escritorio permanece intacto
+===================================================== */
+
+/* TABLETS */
+@media screen and (min-width: 701px) and (max-width: 1024px) {
+
+    .shop-layout {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 0 24px !important;
+        margin: 30px auto !important;
+        gap: 24px !important;
+        box-sizing: border-box;
+    }
+
+    .shop-layout > .filters {
+        width: 100% !important;
+        box-sizing: border-box;
+        padding: 22px !important;
+        border-radius: 18px;
+    }
+
+    .products-content {
+        width: 100% !important;
+        min-width: 0;
+    }
+
+    .products-grid {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 18px !important;
+    }
+
+    .product-card {
+        width: 100% !important;
+        min-width: 0;
+        box-sizing: border-box;
+        padding: 18px !important;
+        height: auto !important;
+    }
+
+    .product-card .product-image {
+        width: 100% !important;
+        height: 190px !important;
+        object-fit: contain !important;
+        margin: 0 auto 14px !important;
+    }
+
+    .product-info h3 {
+        font-size: 15px !important;
+        line-height: 1.45 !important;
+        overflow-wrap: break-word !important;
+    }
+}
+
+/* CELULARES */
+@media screen and (max-width: 700px) {
+
+    /* CONTENEDOR GENERAL */
+    .shop-layout {
+        display: flex !important;
+        flex-direction: column !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 0 14px !important;
+        margin: 22px auto !important;
+        gap: 22px !important;
+        box-sizing: border-box;
+    }
+
+    /* FILTROS */
+    .shop-layout > .filters {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        width: 100% !important;
+        padding: 17px !important;
+        margin: 0 !important;
+        box-sizing: border-box;
+        border-radius: 18px !important;
+        background: #ffffff;
+        box-shadow: 0 5px 22px rgba(15, 45, 75, 0.07);
+    }
+
+    .filters-title {
+        grid-column: 1 / -1;
+        margin: 0 0 4px !important;
+        font-size: 21px !important;
+        color: #082b50;
+    }
+
+    .filter-group {
+        width: 100%;
+        min-width: 0;
+        margin: 0 !important;
+    }
+
+    .filter-toggle {
+        width: 100% !important;
+        min-height: 48px;
+        padding: 12px !important;
+        font-size: 13px !important;
+        border-radius: 11px !important;
+        box-sizing: border-box;
+    }
+
+    .btn-filtrar,
+    .btn-limpiar {
+        width: 100% !important;
+        min-height: 45px;
+        margin: 0 !important;
+        border-radius: 11px !important;
+        font-size: 13px !important;
+    }
+
+    .btn-limpiar {
+        grid-column: 2;
+    }
+
+    /* PRODUCTOS */
+    .products-content {
+        width: 100% !important;
+        min-width: 0;
+    }
+
+    .section-title {
+        display: flex !important;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 17px !important;
+    }
+
+    .section-title h2 {
+        font-size: 20px !important;
+        line-height: 1.25 !important;
+        margin: 0 !important;
+    }
+
+    .section-title a {
+        font-size: 13px !important;
+        white-space: nowrap;
+    }
+
+    /* DOS COLUMNAS DE PRODUCTOS */
+    .products-grid {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 13px !important;
+        width: 100% !important;
+    }
+
+    /* TARJETAS */
+    .product-card {
+        display: flex !important;
+        width: 100% !important;
+        min-width: 0 !important;
+        height: auto !important;
+        padding: 12px !important;
+        box-sizing: border-box;
+        border-radius: 15px !important;
+        overflow: hidden;
+        background: #ffffff;
+        box-shadow: 0 4px 16px rgba(15, 45, 75, 0.06);
+    }
+
+    .product-link {
+        display: flex !important;
+        flex-direction: column !important;
+        width: 100%;
+        height: 100%;
+        text-decoration: none;
+    }
+
+    /* FOTOGRAFÍAS */
+    .product-card .product-image {
+        display: block !important;
+        width: 100% !important;
+        height: 145px !important;
+        object-fit: contain !important;
+        margin: 0 auto 12px !important;
+        padding: 4px;
+        box-sizing: border-box;
+    }
+
+    /* INFORMACIÓN */
+    .product-info {
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+        flex: 1;
+    }
+
+    .product-info h3 {
+        font-size: 13px !important;
+        line-height: 1.4 !important;
+        font-weight: 650 !important;
+        color: #202b38 !important;
+        overflow-wrap: break-word !important;
+        word-break: normal !important;
+        margin: 5px 0 7px !important;
+    }
+
+    .product-info .sku {
+        font-size: 11px !important;
+        color: #7b8490 !important;
+        margin: 0 0 10px !important;
+    }
+
+    /* ETIQUETAS */
+    .product-tags {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        gap: 5px !important;
+        margin-top: auto !important;
+        padding-top: 12px;
+    }
+
+    .product-tag {
+        max-width: 100%;
+        padding: 5px 7px !important;
+        font-size: 9px !important;
+        line-height: 1.2;
+        border-radius: 6px !important;
+        white-space: normal !important;
+    }
+
+    /* PRECIO */
+    .product-price {
+        margin-top: 12px !important;
+        font-size: 17px !important;
+        font-weight: 800 !important;
+        color: #082f59 !important;
+    }
+}
+
+/* CELULARES MUY ESTRECHOS */
+@media screen and (max-width: 360px) {
+
+    .products-grid {
+        gap: 9px !important;
+    }
+
+    .product-card {
+        padding: 9px !important;
+    }
+
+    .product-card .product-image {
+        height: 125px !important;
+    }
+
+    .product-info h3 {
+        font-size: 12px !important;
+    }
+}
