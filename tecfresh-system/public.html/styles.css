@@ -8620,66 +8620,62 @@ body.mobile-menu-open {
 
 
 /* ==========================================
-   TECFRESH - SEPARACIÓN DESKTOP Y MÓVIL
+   TECFRESH - SLIDER RESPONSIVE CORREGIDO
 ========================================== */
 
-/* ESCRITORIO: recuperar banners horizontales */
+
 @media screen and (min-width: 769px) {
+
+       #heroSlider {
+        width: 100%;
+        height: 600px !important;
+        min-height: 560px !important;
+        overflow: hidden;
+    }
+
+  #heroSlider .hero-bg-slide {
+    background-size: 125% auto !important;
+    background-position: left center !important;
+    background-position: 60% center !important;
+    background-repeat: no-repeat !important;
+}
 
     #heroSlider .hero-bg-slide:nth-child(1) {
         background-image: url("img/PORTADA_PRINCIPAL.png") !important;
-        background-size: cover !important;
-        background-position: center !important;
     }
 
     #heroSlider .hero-bg-slide:nth-child(2) {
         background-image: url("img/PORTADA PRINCIPAL 2.2.png") !important;
-        background-size: cover !important;
-        background-position: center !important;
     }
 
     #heroSlider .hero-bg-slide:nth-child(3) {
         background-image: url("img/PORTADA PRINCIPAL 3.png") !important;
-        background-size: cover !important;
-        background-position: center !important;
     }
 
     #heroSlider .hero-inner {
         display: flex !important;
     }
+
+    /* TEXTOS DEL BANNER - ESCRITORIO */
+
+#heroSlider .hero-content {
+    max-width: 650px !important;
 }
 
-/* MÓVILES: utilizar banners verticales */
-@media screen and (max-width: 768px) {
+#heroSlider .hero-badge {
+    font-size: 12px !important;
+    padding: 9px 17px !important;
+}
 
-    #heroSlider.hero-banner {
-        width: 100%;
-        height: auto !important;
-        min-height: 0 !important;
-        aspect-ratio: 1024 / 1536;
-        overflow: hidden;
-        position: relative;
-    }
+#heroSlider .hero-content h1 {
+    font-size: 70px !important;
+    line-height: 1.15 !important;
+    font-weight: 800 !important;
+}
 
-    #heroSlider .hero-bg-slide {
-        background-size: contain !important;
-        background-position: center center !important;
-        background-repeat: no-repeat !important;
-    }
-
-    #heroSlider .hero-bg-slide:nth-child(1) {
-        background-image: url("img/PORTADA_MOVIL_1.png") !important;
-    }
-
-    #heroSlider .hero-bg-slide:nth-child(2) {
-        background-image: url("img/PORTADA_MOVIL_2.png") !important;
-    }
-
-    #heroSlider .hero-bg-slide:nth-child(3) {
-        background-image: url("img/PORTADA_MOVIL_3.png") !important;
-    }
-
-    #heroSlider .hero-inner {
-        display: none !important;
-    }
+#heroSlider .hero-content p {
+    font-size: 19px !important;
+    line-height: 1.6 !important;
+    max-width: 620px !important;
+}
 }
